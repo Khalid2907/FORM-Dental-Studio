@@ -607,8 +607,388 @@
                 </p>
             </section>
 
+            <section class="appointments" id="appointments">
+
+                <div class="appointments-text">
+                    <p>
+                        08 / APPOINTMENT
+                    </p>
+                    <h2>
+                        READY FOR A <br>
+                        BETTER SMILE
+                    </h2>
+                    <p>
+                        Your next step starts with a conversation. Book your first visit with FORM.
+                    </p>
+                    <a class="contact-link" href="#detail-dialog" data-detail="reception">
+                        +20 10 XXXX XXXX
+                    </a>
+                </div>
+
+                <form id="appointment-form" aria-describedby="appointment-form-note">
+                    <h3>Request an appointment</h3>
+                    <div class="appointment-fields">
+                        <div class="form-field">
+                            <label for="full-name">Full name</label>
+                            <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone-number">Phone number</label>
+                            <input id="phone-number" name="phone" type="tel" autocomplete="tel" placeholder="+20" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email-address">Email address</label>
+                            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="preferred-treatment">Preferred treatment</label>
+                            <select id="preferred-treatment" name="preferredTreatment" required>
+                                <option value="" selected disabled>Select treatment</option>
+                                <option value="General dentistry">General dentistry</option>
+                                <option value="Cosmetic dentistry">Cosmetic dentistry</option>
+                                <option value="Teeth whitening">Teeth whitening</option>
+                                <option value="Orthodontics">Orthodontics</option>
+                                <option value="Dental implants">Dental implants</option>
+                                <option value="Pediatric dentistry">Pediatric dentistry</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="preferred-date">Preferred appointment date</label>
+                            <input id="preferred-date" name="preferredDate" type="date" required>
+                        </div>
+                        <div class="form-field form-field-wide">
+                            <label for="appointment-message">Additional message <span>(optional)</span></label>
+                            <textarea id="appointment-message" name="message" placeholder="Anything else?"></textarea>
+                        </div>
+                    </div>
+                    <p id="appointment-form-note">
+                        Portfolio demo only. No appointment details are sent.
+                        <button class="inline-link" type="button" data-detail="request-help">Check your details</button>
+                        <button class="inline-link" type="button" data-detail="privacy">Privacy</button>
+                    </p>
+                    <button class="submit-btn" type="submit">
+                        REVIEW YOUR VISIT <span class="arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <a class="booking-flow-link" href="pages/booking/booking.html">
+                        Use the step-by-step request <span class="arrow" aria-hidden="true">→</span>
+                    </a>
+                </form>
+
+            </section>
+
+            <section class="patient-information">
+
+                <p>
+                    09 / PATIENT INFORMATION
+                </p>
+                <h2>
+                    GOOD <br>
+                    QUESTIONS <br>
+                    CLEAR <br>
+                    ANSWERS.
+                </h2>
+                <div class="common-questions-container">
+
+                    <article class="common-questions-container-card is-open">
+                        <h3>
+                            <button 
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="true"
+                                aria-controls="answer-1"
+                            >
+                                <span>
+                                    How can I book my first appointment?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">−</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-1">
+                            <p class="common-questions-container-card-answer">
+                                Use the appointment request form or contact the clinic by phone or WhatsApp. The team will confirm the available time with you.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="common-questions-container-card">
+                        <h3>
+                            <button
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="answer-2"
+                            >
+                                <span>
+                                    What should I expect during my first visit?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-2">
+                            <p class="common-questions-container-card-answer">
+                                Your first visit includes a comprehensive exam, digital X-rays, and a personalized treatment plan. If you have previous dental records, we recommend bringing them to help us understand your oral health history.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="common-questions-container-card">
+                        <h3>
+                            <button
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="answer-3"
+                            >
+                                <span>
+                                    Do you offer cosmetic dental treatments?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-3">
+                            <p class="common-questions-container-card-answer">
+                                Yes. Our team can discuss cosmetic options and help you choose an approach that fits your goals.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="common-questions-container-card">
+                        <h3>
+                            <button
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="answer-4"
+                            >
+                                <span>
+                                    How often should I visit the dentist?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-4">
+                            <p class="common-questions-container-card-answer">
+                                Visit frequency depends on your oral health and care plan. Our clinicians can recommend a schedule after your check-up.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="common-questions-container-card">
+                        <h3>
+                            <button
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="answer-5"
+                            >
+                                <span>
+                                    Do you offer orthodontic consultations?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-5">
+                            <p class="common-questions-container-card-answer">
+                                Yes. Our orthodontist can discuss braces and clear aligners and help you understand your options.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="common-questions-container-card">
+                        <h3>
+                            <button
+                                class="common-questions-container-card-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="answer-6"
+                            >
+                                <span>
+                                    Where is FORM Dental Studio located?
+                                </span>
+                                <span class="icon-sign" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="common-questions-container-card-answer-container" id="answer-6">
+                            <p class="common-questions-container-card-answer">
+                                FORM Dental Studio is in New Cairo, Cairo, Egypt. See the location section for map details.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="visit-form" id="visit-form">
+
+                <div class="visit-form-container">
+                    <div class="visit-form-container-text-container">
+                        <p>
+                            VISIT FORM
+                        </p>
+                        <h2>
+                            FIND US IN <br>
+                            NEW CAIRO.
+                        </h2>
+                        <h4>
+                            New Cairo, Cairo, EGYPT
+                        </h4>
+                        <p>
+                            +20 10 XXXX XXXX
+                        </p>
+                        <p>
+                            hello@formdental.example
+                        </p>
+                        <a href="#appointment-form">
+                            REQUEST AN APPOINTMENT <span class="arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="directions-button" href="#detail-dialog" data-detail="location">
+                            VIEW MAP <span class="arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <div class="visit-form-container-image" id="clinic-map">
+                        <img src="assets/images/map-new-cairo.jpg" alt="Map showing FORM Dental Studio in New Cairo">
+                    </div>
+                </div>
+
+            </section>
 
         </main>
+
+        <footer class="site-footer">
+
+            <div class="site-footer-inner">
+                <div class="footer-brand">
+                    <a href="#hero-page" aria-label="FORM Dental Studio home">
+                        <img src="assets/logo/form-logo-white.svg" alt="">
+                    </a>
+                    <p class="footer-tagline">
+                        Dentistry, redesigned.
+                    </p>
+                </div>
+
+                <div class="footer-content">
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <ul>
+                            <li>
+                                <a href="#hero-page">
+                                    HOME
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#the-form-approach">
+                                    ABOUT
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#what-we-do">
+                                    TREATMENTS
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#inside-form">
+                                    OUR STUDIO
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#visit-form">
+                                    CONTACT
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <nav class="footer-services" aria-label="Treatments">
+                        <ul>
+                            <li>
+                                <a href="#general-dentistry">
+                                    General dentistry
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#cosmetic-dentistry">
+                                    Cosmetic dentistry
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#teeth-whitening">
+                                    Teeth whitening
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#orthodontics">
+                                    Orthodontics
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#dental-implants">
+                                    Dental implants
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#pediatric-dentistry">
+                                    Pediatric dentistry
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="footer-contact">
+                        <h2>NEW CAIRO, EGYPT</h2>
+                        <address>
+                            <a href="mailto:hello@formdental.example">
+                                hello@formdental.example
+                            </a>
+                            <span>
+                                +20 10 XXXX XXXX
+                            </span>
+                        </address>
+                        <ul class="footer-social-links">
+                            <li>
+                                <a href="#detail-dialog" data-detail="social">
+                                    <span aria-hidden="true">◎</span> Instagram
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#detail-dialog" data-detail="social">
+                                    <span aria-hidden="true">f</span> Facebook
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-legal">
+                    <p>
+                        © 2026 FORM Dental Studio
+                    </p>
+                    <a href="#detail-dialog" data-detail="privacy">
+                        Privacy policy
+                    </a>
+                    <a href="#detail-dialog" data-detail="terms">
+                        Terms &amp; conditions
+                    </a>
+                </div>
+
+            </div>
+
+        </footer>
+        
+        <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+            <div class="detail-dialog-card">
+                <p class="detail-dialog-eyebrow" id="detail-eyebrow">
+
+                </p>
+                <h2 class="detail-dialog-title" id="detail-title">
+
+                </h2>
+                <div class="detail-dialog-body" id="detail-body">
+                    
+                </div>
+                <button type="button" class="detail-dialog-close" id="detail-close">
+                    Close <span aria-hidden="true">×</span>
+                </button>
+            </div>
+        </dialog>
 
         <script src="script.js"></script>
     </body>
