@@ -556,3 +556,557 @@ header > nav {
     letter-spacing: 0.06em;
 }
 
+.the-results {
+    background: var(--white);
+}
+
+.the-results-text > p:nth-of-type(2) {
+    max-width: 45rem;
+    margin-bottom: 1.5rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.the-results-text > p:nth-of-type(2) img {
+    width: min(100%, 38rem);
+}
+
+.the-results-cards {
+    display: grid;
+    width: min(100%, var(--content-width));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0 auto;
+}
+
+.the-results-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+}
+
+.the-results-card-before,
+.the-results-card-after {
+    position: relative;
+    overflow: hidden;
+}
+
+.the-results-card-before img,
+.the-results-card-after img {
+    width: 100%;
+    aspect-ratio: 1.35 / 1;
+    object-fit: cover;
+}
+
+.the-results-card-before > p,
+.the-results-card-after > p {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 0.25rem 0.4rem;
+    background: var(--white);
+    font-size: 0.55rem;
+    font-weight: 700;
+}
+
+.the-results-card > div:last-child {
+    grid-column: 1 / -1;
+    padding-top: 0.35rem;
+}
+
+.the-results-card h4 {
+    margin-bottom: 0.25rem;
+    font-size: 0.7rem;
+}
+
+.the-results-card > div:last-child p {
+    color: var(--muted);
+    font-size: 0.7rem;
+}
+
+.kind-words {
+    background: var(--ivory);
+}
+
+.kind-words-cards {
+    display: grid;
+    width: min(100%, var(--content-width));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 2rem auto 0;
+}
+
+.kind-words-card {
+    background: var(--white);
+}
+
+.reviews-disclaimer {
+    width: min(100%, var(--content-width));
+    margin: 0.9rem auto 0;
+    color: var(--muted);
+    font-size: 0.62rem;
+}
+
+.kind-words-card-content {
+    display: flex;
+    min-height: 14rem;
+    flex-direction: column;
+    padding: 1.15rem;
+}
+
+.stars {
+    margin-bottom: 0.6rem;
+    color: var(--primary-blue);
+    letter-spacing: 0.08em;
+}
+
+.patient-review {
+    margin-bottom: 1.4rem;
+    font-size: 0.82rem;
+}
+
+.reviewer-info {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e7e2d9;
+}
+
+.reviewer-info h4 {
+    margin-bottom: 0.2rem;
+    font-size: 0.8rem;
+}
+
+.reviewer-info p {
+    color: var(--muted);
+    font-size: 0.68rem;
+}
+
+.appointments {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+    gap: clamp(2rem, 6vw, 6rem);
+    color: var(--white);
+    background: var(--primary-blue);
+}
+
+.appointments h2 {
+    color: var(--white);
+}
+
+.appointments-text > p:not(:first-child) {
+    max-width: 27rem;
+    margin-bottom: 1rem;
+    color: rgb(255 255 255 / 88%);
+    font-size: 0.85rem;
+}
+
+.appointments form {
+    display: grid;
+    gap: 0.85rem;
+    padding: clamp(1.1rem, 2.5vw, 2rem);
+    color: var(--ink);
+    background: var(--white);
+}
+
+.appointment-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 1rem;
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-field-wide {
+    grid-column: 1 / -1;
+}
+
+.appointments form h3 {
+    margin-bottom: 0.3rem;
+    font-size: 1.25rem;
+}
+
+.appointments form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.appointments form label span {
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.appointments form input,
+.appointments form select,
+.appointments form textarea {
+    width: 100%;
+    min-height: 2.5rem;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid #d6d6d6;
+    border-radius: 0.1rem;
+    color: var(--ink);
+    background: var(--white);
+    font-size: 0.75rem;
+}
+
+.appointments form textarea {
+    min-height: 5rem;
+    resize: vertical;
+}
+
+.appointments form p {
+    color: var(--muted);
+    font-size: 0.65rem;
+}
+
+.inline-link {
+    padding: 0;
+    border: 0;
+    color: var(--primary-blue);
+    background: transparent;
+    font-size: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.submit-btn {
+    justify-self: start;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--primary-blue);
+    color: var(--white);
+    background: var(--primary-blue);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.submit-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.booking-flow-link {
+    justify-self: start;
+    color: var(--primary-blue);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.booking-flow-link:hover {
+    text-decoration: underline;
+}
+
+.patient-information {
+    display: grid;
+    grid-template-columns: minmax(12rem, 0.75fr) minmax(0, 1.25fr);
+    column-gap: clamp(2rem, 7vw, 7rem);
+    background: var(--white);
+}
+
+.patient-information > p:first-child,
+.patient-information > h2 {
+    grid-column: 1;
+}
+
+.patient-information > h2 {
+    align-self: start;
+    margin-top: 1rem;
+    font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+}
+
+.common-questions-container {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
+.common-questions-container-card {
+    border-top: 1px solid #dedede;
+}
+
+.common-questions-container-card:last-child {
+    border-bottom: 1px solid #dedede;
+}
+
+.common-questions-container-card h3 {
+    font: inherit;
+}
+
+.common-questions-container-card-button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border: 0;
+    color: var(--ink);
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+}
+
+.icon-sign {
+    flex: 0 0 auto;
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+}
+
+.common-questions-container-card-answer-container {
+    display: none;
+    padding: 0 2rem 1rem 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.common-questions-container-card.is-open .common-questions-container-card-answer-container {
+    display: block;
+}
+
+.visit-form {
+    background: var(--coral);
+}
+
+.visit-form-container {
+    display: grid;
+    width: min(100%, var(--content-width));
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 6rem);
+    margin-inline: auto;
+}
+
+.visit-form-container-text-container h2 {
+    margin-block: 1rem;
+}
+
+.visit-form-container-text-container h4 {
+    margin-bottom: 0.65rem;
+    font-size: 0.85rem;
+}
+
+.visit-form-container-text-container > p:not(:first-child) {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.contact-link {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+.visit-form-container-text-container > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 1rem 0.8rem 0 0;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--ink);
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.visit-form-container-text-container > a:hover {
+    color: var(--white);
+    background: var(--ink);
+}
+
+.visit-form-container-image img {
+    width: 100%;
+    aspect-ratio: 1.4 / 1;
+    object-fit: cover;
+}
+
+.site-footer {
+    padding: 3rem var(--page-gutter) 1.25rem;
+    color: var(--white);
+    background: var(--ink);
+}
+
+.site-footer-inner {
+    width: min(100%, var(--content-width));
+    margin-inline: auto;
+}
+
+.footer-brand img {
+    width: min(100%, 12rem);
+}
+
+.footer-tagline {
+    margin-top: 0.4rem;
+    font-size: 0.75rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 0.7fr 1.2fr 1fr 1.2fr;
+    gap: 2rem;
+    padding-block: 2rem;
+}
+
+.footer-content ul {
+    display: grid;
+    gap: 0.55rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-content a,
+.footer-content address,
+.footer-content address span {
+    font-size: 0.68rem;
+    font-style: normal;
+}
+
+.footer-contact h2 {
+    margin: 0 0 0.8rem;
+    font-size: 0.8rem;
+    letter-spacing: 0;
+}
+
+.footer-contact address {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.footer-social-links {
+    display: flex !important;
+    gap: 1rem !important;
+    margin-top: 1rem !important;
+}
+
+.footer-legal {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgb(255 255 255 / 20%);
+    font-size: 0.6rem;
+}
+
+.footer-legal p {
+    margin-right: auto;
+}
+
+.detail-dialog {
+    width: min(calc(100% - 2rem), 26rem);
+    max-height: min(80vh, 48rem);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    color: var(--ink);
+    background: transparent;
+}
+
+.detail-dialog::backdrop {
+    background: rgb(32 33 36 / 65%);
+}
+
+.detail-dialog-card {
+    position: relative;
+    padding: 1.35rem;
+    border: 1px solid #e8e4dc;
+    border-radius: 0.4rem;
+    background: var(--white);
+}
+
+.detail-dialog-eyebrow {
+    margin-bottom: 0.7rem;
+    color: var(--primary-blue);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.detail-dialog-title {
+    margin: 0 0 0.65rem;
+    font-size: 1.55rem;
+    letter-spacing: -0.04em;
+    text-transform: none;
+}
+
+.detail-dialog-body {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+.detail-dialog-body img {
+    width: 100%;
+    max-height: 10rem;
+    margin-bottom: 0.65rem;
+    object-fit: cover;
+}
+
+.detail-dialog-body p + p {
+    margin-top: 0.55rem;
+}
+
+.detail-dialog-body dl {
+    display: grid;
+    gap: 0.45rem;
+    margin: 0;
+}
+
+.detail-dialog-body dl > div {
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.5rem;
+}
+
+.detail-dialog-body dt {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.detail-dialog-body dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.detail-dialog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.9rem;
+}
+
+.dialog-action {
+    display: inline-flex;
+    min-height: 2.6rem;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--primary-blue);
+    color: var(--white);
+    background: var(--primary-blue);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.detail-dialog-close {
+    min-height: 2.6rem;
+    margin-top: 0.65rem;
+    padding: 0.65rem 0.9rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background: var(--ivory);
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.detail-dialog-close:hover {
+    background: #eae3d5;
+}
+
