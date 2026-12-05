@@ -1110,3 +1110,311 @@ header > nav {
     background: #eae3d5;
 }
 
+@media (max-width: 900px) {
+    header > nav {
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 0.8rem;
+    }
+
+    .hero-page {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 2rem;
+    }
+
+    .the-difference {
+        gap: 2rem;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    header > nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 0.85rem;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.55rem;
+    }
+
+    .nav-links a {
+        font-size: 0.65rem;
+    }
+}
+
+@media (max-width: 680px) {
+    :root {
+        --page-gutter: 1.25rem;
+    }
+
+    .logo {
+        width: 7rem;
+    }
+
+    header > nav > .cta-button {
+        min-height: 2.35rem;
+        padding: 0.6rem 0.7rem;
+        font-size: 0.62rem;
+    }
+
+    .hero-page {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 0.75rem;
+        padding-block: 1.5rem 2rem;
+    }
+
+    .hero-title {
+        font-size: clamp(1.8rem, 8.5vw, 2.35rem);
+        letter-spacing: -0.08em;
+    }
+
+    .hero-eyebrow {
+        margin-bottom: 0.65rem;
+        font-size: 0.48rem;
+    }
+
+    .hero-description {
+        margin-bottom: 0.75rem;
+        font-size: 0.7rem;
+        line-height: 1.4;
+    }
+
+    .hero-buttons {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.6rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .hero-buttons .cta-button {
+        min-height: 2rem;
+        padding: 0.5rem;
+        font-size: 0.52rem;
+    }
+
+    .explore-link,
+    .hero-stats {
+        font-size: 0.55rem;
+    }
+
+    .hero-image img {
+        aspect-ratio: 0.5 / 1;
+    }
+
+    .the-form-approach,
+    .what-we-do,
+    .the-difference,
+    .the-people,
+    .inside-form,
+    .the-results,
+    .kind-words,
+    .appointments,
+    .patient-information,
+    .visit-form {
+        padding-block: 3.25rem;
+    }
+
+    .approach-items,
+    .what-we-do-items,
+    .the-people-cards,
+    .the-results-cards,
+    .kind-words-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .approach-card {
+        min-height: auto;
+        padding-bottom: 1rem;
+    }
+
+    .the-difference {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 0.6rem;
+    }
+
+    .the-difference-image {
+        grid-row: 1 / span 2;
+        align-self: stretch;
+    }
+
+    .the-difference-image img {
+        height: 100%;
+        aspect-ratio: auto;
+    }
+
+    .the-difference-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .the-difference-cards {
+        grid-column: 2;
+    }
+
+    .the-difference-cards article {
+        padding-block: 0.55rem;
+    }
+
+    .the-difference-cards article p:first-child {
+        font-size: 0.65rem;
+    }
+
+    .the-difference-cards article p:last-child {
+        font-size: 0.6rem;
+    }
+
+    .appointments {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+        gap: 0.7rem;
+    }
+
+    .appointments-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .appointments-text > p:not(:first-child) {
+        font-size: 0.62rem;
+    }
+
+    .appointments form {
+        gap: 0.5rem;
+        padding: 0.7rem;
+    }
+
+    .appointment-fields {
+        gap: 0.45rem;
+    }
+
+    .appointments form h3 {
+        font-size: 0.9rem;
+    }
+
+    .appointments form label,
+    .appointments form input,
+    .appointments form select,
+    .appointments form textarea {
+        font-size: 0.6rem;
+    }
+
+    .appointments form input,
+    .appointments form select {
+        min-height: 2rem;
+        padding: 0.35rem;
+    }
+
+    .appointments form textarea {
+        min-height: 3.5rem;
+    }
+
+    .patient-information {
+        display: grid;
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+        column-gap: 0.7rem;
+    }
+
+    .patient-information > h2 {
+        font-size: 1.45rem;
+    }
+
+    .common-questions-container {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+
+    .common-questions-container-card-button {
+        gap: 0.35rem;
+        padding-block: 0.65rem;
+        font-size: 0.62rem;
+    }
+
+    .common-questions-container-card-answer-container {
+        padding-right: 0.25rem;
+        font-size: 0.58rem;
+    }
+
+    .visit-form-container {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+        gap: 0.75rem;
+    }
+
+    .visit-form-container-text-container h2 {
+        font-size: 1.55rem;
+    }
+
+    .visit-form-container-text-container h4,
+    .visit-form-container-text-container > p:not(:first-child) {
+        font-size: 0.62rem;
+    }
+
+    .visit-form-container-text-container > a {
+        gap: 0.2rem;
+        margin: 0.55rem 0.25rem 0 0;
+        padding: 0.45rem;
+        font-size: 0.52rem;
+    }
+
+    .footer-content a,
+    .footer-content address,
+    .footer-content address span {
+        overflow-wrap: anywhere;
+    }
+
+    .site-footer {
+        font-size: 0.65rem;
+    }
+
+    .footer-legal {
+        gap: 0.5rem;
+    }
+
+    .footer-legal p {
+        flex-basis: 100%;
+    }
+
+    .the-people-card > p:nth-of-type(2) {
+        min-height: 0;
+    }
+
+    .inside-form > div:nth-child(2) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .inside-form article {
+        min-height: 9rem;
+    }
+
+    .inside-form article:first-child {
+        min-height: 11rem;
+    }
+
+    .patient-information > h2 {
+        margin-bottom: 0.8rem;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
