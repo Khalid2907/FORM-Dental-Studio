@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Review a sample appointment request before completing the demo.">
+        <title>Review your visit | FORM Dental Studio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Inter+Tight:wght@700;800&display=swap">
+        <link rel="stylesheet" href="styles/booking.css">
+        <link rel="stylesheet" href="styles/review.css">
+        <script src="scripts/review.js" defer></script>
+    </head>
+    <body>
+        <header class="flow-header">
+            <a href="../../index.html" aria-label="FORM Dental Studio home">
+                <img src="../../assets/logo/form-wordmark.svg" alt="FORM Dental Studio">
+            </a>
+            <a class="return-link" href="../../index.html#appointments">Return to the landing page</a>
+        </header>
+
+        <main class="flow-shell">
+            <ol class="stepper" aria-label="Appointment request progress">
+                <li class="is-complete"><span aria-hidden="true">✓</span><strong>Visit</strong></li>
+                <li class="is-complete"><span aria-hidden="true">✓</span><strong>Your details</strong></li>
+                <li class="is-current" aria-current="step"><span>3</span><strong>Review</strong></li>
+            </ol>
+
+            <section class="booking-card" aria-labelledby="flow-title">
+                <p class="eyebrow">Sample request · Step 3 of 3</p>
+                <h1 id="flow-title">Review your visit</h1>
+                <p class="intro">Check the details below before completing this sample request.</p>
+
+                <dl class="request-summary" id="request-summary"></dl>
+                <p class="form-note" id="flow-error" role="alert"></p>
+
+                <form id="review-form" class="flow-form">
+                    <label class="consent">
+                        <input type="checkbox" name="demoConsent" required>
+                        <span>I understand this is a portfolio demo and no request will be sent.</span>
+                    </label>
+                    <div class="form-actions">
+                        <a class="button button-secondary" href="details.html">Back</a>
+                        <button class="button button-primary" type="submit">Submit sample request <span class="arrow" aria-hidden="true">↗</span></button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>

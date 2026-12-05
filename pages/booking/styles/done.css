@@ -1,0 +1,21 @@
+.completion-card {
+    text-align: center;
+}
+
+.completion-mark {
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    margin: 1rem auto;
+    border-radius: 50%;
+    color: var(--white);
+    background: var(--blue);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.completion-card .intro {
+    max-width: 30rem;
+    margin-inline: auto;
+}
