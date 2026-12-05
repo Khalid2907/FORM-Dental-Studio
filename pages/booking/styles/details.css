@@ -1,0 +1,14 @@
+.flow-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.flow-form > .form-note,
+.flow-form > .form-actions {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 520px) {
+    .flow-form {
+        grid-template-columns: 1fr;
+    }
+}
