@@ -13,79 +13,93 @@ const detailContent = {
         image: "assets/images/detail/consultation.jpg",
         description: "We’ll review your dental history, examine your teeth and gums, and talk through any changes you’ve noticed."
     },
+
     "treatment-cosmetic": {
         eyebrow: "Treatments",
         title: "Cosmetic dentistry",
         image: "assets/images/detail/shade-guide.jpg",
         description: "Bring the questions you have about your smile. We’ll discuss possible approaches, their trade-offs, and the care they involve."
     },
+
     "treatment-whitening": {
         eyebrow: "Treatments",
         title: "Teeth whitening",
         image: "assets/images/detail/whitening-before.jpg",
         description: "We’ll assess your starting shade and any sensitivity before discussing suitable options."
     },
+
     "treatment-orthodontics": {
         eyebrow: "Treatments",
         title: "Orthodontics",
         image: "assets/images/detail/aligner.jpg",
         description: "An orthodontic consultation looks at your bite and alignment. You’ll have time to discuss treatment length and daily care."
     },
+
     "treatment-implants": {
         eyebrow: "Treatments",
         title: "Dental implants",
         image: "assets/images/detail/scanner.jpg",
         description: "An assessment looks at the area around the missing tooth and helps you compare restorative options."
     },
+
     "treatment-pediatric": {
         eyebrow: "Treatments",
         title: "Pediatric dentistry",
         image: "assets/images/detail/lounge.jpg",
         description: "We introduce the space at your child’s pace and discuss everyday habits with you."
     },
+
     "doctor-omar": {
         eyebrow: "General & cosmetic dentist",
         title: "Dr. Omar Hassan",
         image: "assets/images/detail/omar.jpg",
         description: "Omar starts with what you want to change and what you want to keep. His consultations cover routine care and cosmetic options. Fictional clinician profile."
     },
+
     "doctor-lina": {
         eyebrow: "Orthodontist",
         title: "Dr. Lina Adel",
         image: "assets/images/detail/lina.jpg",
         description: "Lina makes the choices around braces and aligners easier to understand. Her consultations focus on bite, alignment, and treatment choices. Fictional clinician profile."
     },
+
     "doctor-youssef": {
         eyebrow: "Restorative dentist",
         title: "Dr. Youssef Nabil",
         image: "assets/images/detail/youssef.jpg",
         description: "Youssef helps patients weigh options for repairing or replacing teeth. His consultations cover restorative damage or missing teeth. Fictional clinician profile."
     },
+    
     location: {
         eyebrow: "Location",
         title: "New Cairo, Egypt",
         description: "FORM Dental Studio is a fictional studio. The map indicates the location experience; the address is a placeholder."
     },
+    
     reception: {
         eyebrow: "Contact",
         title: "Message reception",
         description: "The live clinic would open a WhatsApp conversation with reception. The number in this fictional studio concept is a placeholder."
     },
+    
     social: {
         eyebrow: "Social",
         title: "FORM on social",
         description: "Instagram and Facebook are demonstration links for this fictional studio."
     },
+    
     privacy: {
         eyebrow: "Privacy policy",
         title: "Your privacy",
         description: "This design prototype uses sample information. Appointment interactions simulate the reception experience and do not send or store patient details."
     },
+    
     terms: {
         eyebrow: "Terms & conditions",
         title: "Portfolio concept",
         description: "FORM Dental Studio, its team, reviews, and illustrated outcomes were created for this design project."
     },
+    
     "request-help": {
         eyebrow: "Appointment request",
         title: "Check your details",
@@ -193,21 +207,53 @@ function showCompletion() {
     });
 }
 
-faqButtons.forEach((button) => {
-    button.addEventListener("click", () => {
+function initFAQ() {
+    faqButtons.forEach((button) => {
         const card = button.closest(".common-questions-container-card");
-        const icon = button.querySelector(".icon-sign");
+        const answer = card?.querySelector(".common-questions-container-card-answer-container");
 
-        if (!card || !icon) {
-            throw new Error("FAQ buttons must be inside a card and contain an icon.");
+        if (card && answer) {
+            answer.hidden = !card.classList.contains("is-open");
         }
 
-        const isExpanded = button.getAttribute("aria-expanded") === "true";
-        button.setAttribute("aria-expanded", String(!isExpanded));
-        card.classList.toggle("is-open", !isExpanded);
-        icon.textContent = isExpanded ? "+" : "−";
+        button.addEventListener("click", () => {
+            if (!card || !answer) {
+                return;
+            }
+
+            const willOpen = !card.classList.contains("is-open");
+
+            faqButtons.forEach((otherButton) => {
+                if (otherButton !== button) {
+                    const otherCard = otherButton.closest(".common-questions-container-card");
+                    const otherAnswer = otherCard?.querySelector(".common-questions-container-card-answer-container");
+
+                    if (otherAnswer) {
+                        otherAnswer.hidden = true;
+                    }
+                    otherCard?.classList.remove("is-open");
+                    otherButton.setAttribute("aria-expanded", "false");
+
+                    const otherIcon = otherButton.querySelector(".icon-sign");
+                    if (otherIcon) {
+                        otherIcon.textContent = "+";
+                    }
+                }
+            });
+
+            answer.hidden = !willOpen;
+            card.classList.toggle("is-open", willOpen);
+            button.setAttribute("aria-expanded", String(willOpen));
+
+            const icon = button.querySelector(".icon-sign");
+            if (icon) {
+                icon.textContent = willOpen ? "−" : "+";
+            }
+        });
     });
-});
+}
+
+initFAQ();
 
 document.querySelectorAll("[data-detail]").forEach((trigger) => {
     trigger.addEventListener("click", (event) => {
