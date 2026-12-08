@@ -956,3 +956,1116 @@ header > nav {
 
 }
 
+.the-results {
+
+    width: 100%;
+    background-color: var(--Off-white);
+    padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
+
+}
+
+.the-results-text > p:first-child {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 1rem;
+
+}
+
+.the-results-text h2 {
+
+    font-family: var(--Font-heading);
+    font-size: clamp(2.375rem, 4.45vw, 4rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    max-width: 15ch;
+    margin-bottom: 1.5rem;
+
+}
+
+.the-results-text > p:nth-of-type(2) {
+
+    max-width: 39rem;
+    margin-bottom: 2rem;
+
+}
+
+.the-results-text > p:nth-of-type(2) img {
+
+    width: min(100%, 34rem);
+
+}
+
+.the-results-cards {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+
+}
+
+.the-results-card {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.625rem;
+    row-gap: 0.625rem;
+
+}
+
+.the-results-card-before,
+.the-results-card-after {
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+
+}
+
+.the-results-card-before img,
+.the-results-card-after img {
+
+    width: 100%;
+    aspect-ratio: 309 / 185;
+    object-fit: cover;
+
+}
+
+.the-results-card-before > p,
+.the-results-card-after > p {
+
+    font-family: var(--Font-sans);
+    font-size: 0.625rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+
+}
+
+.the-results-card > div:last-child {
+
+    grid-column: 1 / -1;
+    padding-top: 0.15rem;
+
+}
+
+.the-results-card h4 {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 0.3rem;
+
+}
+
+.the-results-card > div:last-child p {
+
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--Muted-gray);
+
+}
+
+.kind-words {
+
+    width: 100%;
+    background-color: var(--Warm-ivory);
+    padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
+
+}
+
+.kind-words-text > p:first-child {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 1rem;
+
+}
+
+.kind-words-text h2 {
+
+    font-family: var(--Font-heading);
+    font-size: clamp(2.375rem, 4.45vw, 4rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    max-width: 15ch;
+    margin-bottom: 2.5rem;
+
+}
+
+.kind-words-cards {
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 1.125rem;
+
+}
+
+.kind-words-card {
+
+    background-color: var(--Off-white);
+
+}
+
+.kind-words-card-content {
+
+    display: flex;
+    flex-direction: column;
+    padding: 1.625rem 1.5rem;
+
+}
+
+.stars {
+
+    font-size: 0.8125rem;
+    letter-spacing: 0.18em;
+    color: var(--Primary-blue);
+    margin-bottom: 1rem;
+
+}
+
+.patient-review {
+
+    font-family: var(--Font-sans);
+    font-size: 1.0625rem;
+    font-weight: 400;
+    line-height: 1.48;
+    color: var(--Dark-ink);
+    margin-bottom: 1.25rem;
+
+}
+
+.reviewer-info h4 {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--Dark-ink);
+    margin-bottom: 0.2rem;
+
+}
+
+.reviewer-info p {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--Muted-gray);
+
+}
+
+.reviews-disclaimer {
+
+    margin-top: 1.5rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--Muted-gray);
+
+}
+
+.appointments {
+
+    width: 100%;
+    background-color: var(--Primary-blue);
+    color: var(--Off-white);
+    padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38.75rem);
+    align-items: start;
+    gap: clamp(2.5rem, 5.5vw, 5rem);
+
+}
+
+.appointments-text {
+
+    max-width: 30rem;
+    padding-top: 0.5rem;
+
+}
+
+.appointments-text > p:first-child {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Off-white);
+    margin-bottom: 1rem;
+
+}
+
+.appointments-text h2 {
+
+    font-family: var(--Font-heading);
+    font-size: clamp(2.375rem, 4.45vw, 4rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    color: var(--Off-white);
+    margin-bottom: 1.25rem;
+
+}
+
+.appointments-text > p:not(:first-child) {
+
+    font-family: var(--Font-sans);
+    font-size: 1.0625rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 1.375rem;
+
+}
+
+.contact-link {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--Off-white);
+    transition: opacity 0.2s ease;
+
+}
+
+.contact-link:hover {
+
+    opacity: 0.8;
+    text-decoration: underline;
+
+}
+
+.appointments form {
+
+    width: 100%;
+    background-color: var(--Off-white);
+    color: var(--Dark-ink);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.125rem;
+
+}
+
+.appointments form h3 {
+
+    font-family: var(--Font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--Dark-ink);
+
+}
+
+.appointment-fields {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    row-gap: 1rem;
+
+}
+
+.form-field {
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.4375rem;
+    min-width: 0;
+
+}
+
+.form-field-wide {
+
+    grid-column: 1 / -1;
+
+}
+
+.appointments form label {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--Dark-ink);
+    line-height: 1.3;
+
+}
+
+.appointments form label span {
+
+    font-weight: 400;
+    color: var(--Muted-gray);
+
+}
+
+.appointments form input,
+.appointments form select,
+.appointments form textarea {
+
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.625rem 0.875rem;
+    background-color: var(--Off-white);
+    border: 1px solid var(--Light-border);
+    border-radius: 0.25rem;
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--Dark-ink);
+    transition: border-color 0.2s ease;
+
+}
+
+.appointments form input::placeholder,
+.appointments form textarea::placeholder {
+
+    color: var(--Muted-gray);
+    opacity: 0.8;
+
+}
+
+.appointments form input:focus,
+.appointments form select:focus,
+.appointments form textarea:focus {
+
+    border-color: var(--Primary-blue);
+    outline: none;
+
+}
+
+.appointments form textarea {
+
+    min-height: 4.75rem;
+    resize: vertical;
+
+}
+
+.appointments form p {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--Muted-gray);
+
+}
+
+.inline-link {
+
+    margin-left: 0.35rem;
+    padding: 0;
+    font-family: var(--Font-sans);
+    font-size: inherit;
+    font-weight: 700;
+    color: var(--Primary-blue);
+    text-decoration: underline;
+
+}
+
+.submit-btn {
+
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9375rem 1.375rem;
+    background-color: var(--Primary-blue);
+    color: var(--Off-white);
+    border: 1px solid var(--Primary-blue);
+    border-radius: 0.3125rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+
+}
+
+.submit-btn:hover {
+
+    background-color: var(--Deep-blue);
+    border-color: var(--Deep-blue);
+
+}
+
+.booking-flow-link {
+
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--Primary-blue);
+
+}
+
+.booking-flow-link:hover {
+
+    text-decoration: underline;
+
+}
+
+.patient-information {
+
+    width: 100%;
+    background-color: var(--Off-white);
+    color: var(--Dark-ink);
+    padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 46.4375rem);
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    column-gap: clamp(2.5rem, 5vw, 4.5rem);
+
+}
+
+.patient-information > p:first-child {
+
+    grid-column: 1;
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 1rem;
+
+}
+
+.patient-information > h2 {
+
+    grid-column: 1;
+    align-self: start;
+    font-family: var(--Font-heading);
+    font-size: clamp(2.375rem, 4.45vw, 4rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+
+}
+
+.common-questions-container {
+
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5625rem;
+
+}
+
+.common-questions-container-card {
+
+    background-color: var(--Off-white);
+    border: 1px solid var(--Light-border);
+    padding: 0 1.125rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+
+}
+
+.common-questions-container-card:hover,
+.common-questions-container-card.is-open {
+
+    border-color: var(--Dark-ink);
+
+}
+
+.common-questions-container-card h3 {
+
+    font: inherit;
+
+}
+
+.common-questions-container-card-button {
+
+    width: 100%;
+    min-height: 3.625rem;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: left;
+    cursor: pointer;
+
+}
+
+.common-questions-container-card-button > span:first-child {
+
+    font-family: var(--Font-sans);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--Dark-ink);
+
+}
+
+.icon-sign {
+
+    flex-shrink: 0;
+    font-family: var(--Font-sans);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--Primary-blue);
+
+}
+
+.common-questions-container-card-answer-container {
+
+    display: none;
+    padding: 0 2.5rem 1.125rem 0;
+
+}
+
+.common-questions-container-card.is-open .common-questions-container-card-answer-container {
+
+    display: block;
+
+}
+
+.common-questions-container-card-answer-container[hidden] {
+
+    display: none;
+
+}
+
+.common-questions-container-card-answer {
+
+    font-family: var(--Font-sans);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--Muted-gray);
+    max-width: 42rem;
+
+}
+
+.visit-form {
+
+    width: 100%;
+    background-color: var(--Coral-accent);
+    color: var(--Dark-ink);
+    padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
+
+}
+
+.visit-form-container {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 41.75rem);
+    align-items: center;
+    gap: clamp(2.5rem, 5.5vw, 5.5rem);
+
+}
+
+.visit-form-container-text-container {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+
+.visit-form-container-text-container > p:first-child {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 1rem;
+
+}
+
+.visit-form-container-text-container h2 {
+
+    font-family: var(--Font-heading);
+    font-size: clamp(2.375rem, 4.45vw, 4rem);
+    font-weight: 800;
+    line-height: 0.96;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    color: var(--Dark-ink);
+    margin-bottom: 1.125rem;
+
+}
+
+.visit-form-container-text-container h4 {
+
+    font-family: var(--Font-sans);
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--Dark-ink);
+    margin-bottom: 1rem;
+
+}
+
+.visit-form-container-text-container > p:not(:first-child) {
+
+    font-family: var(--Font-sans);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--Dark-ink);
+    margin-bottom: 0.25rem;
+
+}
+
+.visit-form-container-text-container > a:not(.directions-button) {
+
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--Primary-blue);
+    transition: opacity 0.2s ease;
+
+}
+
+.visit-form-container-text-container > a:not(.directions-button):hover {
+
+    opacity: 0.78;
+
+}
+
+.directions-button {
+
+    margin-top: 0.875rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.25rem;
+    background-color: var(--Warm-ivory);
+    color: var(--Dark-ink);
+    border-radius: 0.3125rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease;
+
+}
+
+.directions-button:hover {
+
+    background-color: var(--Off-white);
+
+}
+
+.visit-form-container-image {
+
+    width: 100%;
+
+}
+
+.visit-form-container-image img {
+
+    width: 100%;
+    aspect-ratio: 668 / 320;
+    object-fit: cover;
+
+}
+
+.site-footer {
+
+    width: 100%;
+    background-color: var(--Dark-ink);
+    color: var(--Off-white);
+    padding: 4.5rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2)) 2.5rem;
+
+}
+
+.site-footer-inner {
+
+    width: 100%;
+
+}
+
+.footer-brand {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2.75rem;
+
+}
+
+.footer-brand img {
+
+    width: 17.3125rem;
+    height: auto;
+
+}
+
+.footer-tagline {
+
+    font-family: var(--Font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--Off-white);
+
+}
+
+.footer-content {
+
+    display: grid;
+    grid-template-columns: minmax(8rem, 11rem) minmax(10rem, 13.5rem) minmax(12rem, 16rem);
+    gap: 2.5rem;
+    padding-bottom: 3.25rem;
+
+}
+
+.footer-content ul {
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+
+}
+
+.footer-nav a {
+
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--Off-white);
+    transition: opacity 0.2s ease;
+
+}
+
+.footer-nav a:hover {
+
+    opacity: 0.72;
+
+}
+
+.footer-services a {
+
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--Off-white);
+    transition: opacity 0.2s ease;
+
+}
+
+.footer-services a:hover {
+
+    opacity: 0.72;
+
+}
+
+.footer-contact h2 {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--Off-white);
+    margin-bottom: 0.75rem;
+
+}
+
+.footer-contact address {
+
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    color: rgba(255, 255, 255, 0.82);
+    margin-bottom: 0.75rem;
+
+}
+
+.footer-contact address a:hover {
+
+    color: var(--Off-white);
+
+}
+
+.footer-social-links a {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--Font-sans);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--Off-white);
+    transition: opacity 0.2s ease;
+
+}
+
+.footer-social-links a:hover {
+
+    opacity: 0.72;
+
+}
+
+.footer-legal {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+
+}
+
+.footer-legal p {
+
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.78);
+
+}
+
+.footer-legal a {
+
+    font-weight: 700;
+    color: var(--Off-white);
+    transition: opacity 0.2s ease;
+
+}
+
+.footer-legal a:hover {
+
+    opacity: 0.75;
+
+}
+
+.detail-dialog {
+
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 0.625rem;
+    background-color: var(--Off-white);
+    color: var(--Dark-ink);
+    width: min(26.25rem, calc(100% - 2rem));
+    max-height: min(85vh, 48rem);
+    box-shadow: 0 1.25rem 3.25rem rgba(32, 33, 36, 0.24);
+
+}
+
+.detail-dialog::backdrop {
+
+    background-color: rgba(32, 33, 36, 0.58);
+    backdrop-filter: blur(2px);
+
+}
+
+.detail-dialog-card {
+
+    padding: 1.875rem;
+    border: 1px solid var(--Card-border);
+    border-radius: 0.625rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+
+.detail-dialog-eyebrow {
+
+    font-family: var(--Font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--Primary-blue);
+    margin-bottom: 0.875rem;
+
+}
+
+.detail-dialog-title {
+
+    font-family: var(--Font-heading);
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: var(--Dark-ink);
+    margin-bottom: 0.875rem;
+
+}
+
+.detail-dialog-body {
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+    margin-bottom: 1.25rem;
+
+}
+
+.detail-dialog-body img {
+
+    width: 100%;
+    max-height: 11.5rem;
+    object-fit: cover;
+
+}
+
+.detail-dialog-body p {
+
+    font-family: var(--Font-sans);
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: var(--Muted-gray);
+
+}
+
+.detail-dialog-body dl {
+
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+
+}
+
+.detail-dialog-body dl > div {
+
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.5rem;
+    font-size: 0.875rem;
+
+}
+
+.detail-dialog-body dt {
+
+    font-weight: 700;
+    color: var(--Dark-ink);
+
+}
+
+.detail-dialog-body dd {
+
+    margin: 0;
+    color: var(--Muted-gray);
+    overflow-wrap: anywhere;
+
+}
+
+.detail-dialog-actions {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    margin-top: 0.25rem;
+
+}
+
+.dialog-action {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.25rem;
+    background-color: var(--Primary-blue);
+    color: var(--Off-white);
+    border-radius: 0.375rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease;
+
+}
+
+.dialog-action:hover {
+
+    background-color: var(--Deep-blue);
+
+}
+
+.detail-dialog-close {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.125rem;
+    background-color: var(--Warm-ivory);
+    color: var(--Dark-ink);
+    border-radius: 0.375rem;
+    font-family: var(--Font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease;
+
+}
+
+.detail-dialog-close:hover {
+
+    background-color: var(--Soft-ivory);
+
+}
+
