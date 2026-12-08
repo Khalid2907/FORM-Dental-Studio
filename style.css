@@ -2069,3 +2069,411 @@ header > nav {
 
 }
 
+@media (max-width: 1024px) {
+
+    header > nav {
+
+        padding: 1.125rem 2.5rem;
+        flex-wrap: wrap;
+        row-gap: 1rem;
+
+    }
+
+    .nav-links {
+
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 1rem;
+
+    }
+
+    .hero-page {
+
+        padding: 2rem 2.5rem 3.75rem;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 20.5rem);
+        gap: 2rem;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(3rem, 7vw, 4.125rem);
+
+    }
+
+    .hero-image img {
+
+        aspect-ratio: 565 / 539;
+
+    }
+
+    .the-form-approach,
+    .what-we-do,
+    .the-difference,
+    .the-people,
+    .inside-form,
+    .the-results,
+    .kind-words,
+    .appointments,
+    .patient-information,
+    .visit-form {
+
+        padding: 4.5rem 2.5rem;
+
+    }
+
+    .approach-items {
+
+        gap: 1.5rem;
+
+    }
+
+    .the-difference {
+
+        grid-template-columns: minmax(0, 19.5rem) minmax(0, 1fr);
+        column-gap: 2.25rem;
+
+    }
+
+    .the-difference-image img {
+
+        aspect-ratio: 312 / 360;
+
+    }
+
+    .the-results-cards {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .kind-words-cards {
+
+        grid-template-columns: 1fr;
+        gap: 1rem;
+
+    }
+
+    .appointments {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .appointments-text {
+
+        max-width: 38rem;
+        padding-top: 0;
+
+    }
+
+    .patient-information {
+
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        row-gap: 1.5rem;
+
+    }
+
+    .patient-information > p:first-child {
+
+        margin-bottom: 0;
+
+    }
+
+    .patient-information > p:first-child,
+    .patient-information > h2,
+    .common-questions-container {
+
+        grid-column: 1;
+        grid-row: auto;
+
+    }
+
+    .patient-information > h2 br {
+
+        display: none;
+
+    }
+
+    .visit-form-container {
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 21rem);
+        gap: 2rem;
+
+    }
+
+    .visit-form-container-image img {
+
+        aspect-ratio: 1 / 1;
+
+    }
+
+    .site-footer {
+
+        padding: 3.75rem 2.5rem 2.25rem;
+
+    }
+
+    .footer-content {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    header > nav {
+
+        padding: 1rem 1.25rem;
+
+    }
+
+    .logo {
+
+        width: 8.75rem;
+
+    }
+
+    header > nav > .cta-button {
+
+        padding: 0.75rem 1rem;
+        font-size: 0.6875rem;
+
+    }
+
+    .nav-links {
+
+        gap: 0.5rem;
+
+    }
+
+    .nav-links a {
+
+        font-size: 0.6875rem;
+
+    }
+
+    .hero-page {
+
+        padding: 1.75rem 1.25rem 3rem;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(2.875rem, 13vw, 3.625rem);
+
+    }
+
+    .hero-buttons {
+
+        gap: 1rem;
+
+    }
+
+    .hero-image {
+
+        max-width: 100%;
+        justify-self: stretch;
+
+    }
+
+    .hero-image img {
+
+        aspect-ratio: 1 / 1;
+
+    }
+
+    .the-form-approach,
+    .what-we-do,
+    .the-difference,
+    .the-people,
+    .inside-form,
+    .the-results,
+    .kind-words,
+    .appointments,
+    .patient-information,
+    .visit-form {
+
+        padding: 3.75rem 1.25rem;
+
+    }
+
+    .approach-items {
+
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+
+    }
+
+    .what-we-do-items {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .what-we-do-items article,
+    .what-we-do-items article:nth-child(1),
+    .what-we-do-items article:nth-child(2),
+    .what-we-do-items article:nth-child(3),
+    .what-we-do-items article:nth-child(4),
+    .what-we-do-items article:nth-child(5),
+    .what-we-do-items article:nth-child(6) {
+
+        grid-column: 1 / -1;
+
+    }
+
+    .the-difference {
+
+        grid-template-columns: 1fr;
+        row-gap: 2rem;
+
+    }
+
+    .the-difference-image,
+    .the-difference-text,
+    .the-difference-cards {
+
+        grid-column: 1;
+        grid-row: auto;
+
+    }
+
+    .the-difference-image img {
+
+        aspect-ratio: 575 / 476;
+
+    }
+
+    .the-people-cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .inside-form > div:nth-child(2) {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.875rem;
+
+    }
+
+    .inside-form article:nth-child(1) {
+
+        grid-column: 1 / -1;
+
+    }
+
+    .inside-form article:nth-child(2),
+    .inside-form article:nth-child(3),
+    .inside-form article:nth-child(4),
+    .inside-form article:nth-child(5) {
+
+        grid-column: span 1;
+
+    }
+
+    .inside-form article:nth-child(1) img {
+
+        aspect-ratio: 16 / 9;
+
+    }
+
+    .inside-form article:nth-child(2) img,
+    .inside-form article:nth-child(3) img,
+    .inside-form article:nth-child(4) img,
+    .inside-form article:nth-child(5) img {
+
+        height: auto;
+        aspect-ratio: 1 / 1;
+
+    }
+
+    .appointments form {
+
+        padding: 1.5rem 1.25rem;
+
+    }
+
+    .appointment-fields {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .patient-information > h2 {
+
+        font-size: 2.375rem;
+
+    }
+
+    .visit-form-container {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+    .visit-form-container-image img {
+
+        aspect-ratio: 668 / 420;
+
+    }
+
+    .site-footer {
+
+        padding: 3.25rem 1.25rem 2.25rem;
+
+    }
+
+    .footer-brand img {
+
+        width: 15rem;
+
+    }
+
+    .footer-content {
+
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding-bottom: 2.5rem;
+
+    }
+
+    .footer-legal {
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *,
+    *::before,
+    *::after {
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
