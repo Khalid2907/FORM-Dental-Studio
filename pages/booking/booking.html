@@ -1,66 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Start a sample appointment request with FORM Dental Studio.">
-        <title>Request an appointment | FORM Dental Studio</title>
+        <meta name="description" content="Start a sample appointment request with FORM Dental Studio." data-i18n-content="booking.start-a-sample-appointment-request-with">
+        <title data-i18n="booking.request-an-appointment-form-dental-studio">Request an appointment | FORM Dental Studio</title>
+        <script src="../../i18n.js"></script>
+        <script defer src="../../locales/en.js"></script>
+        <script defer src="../../locales/ar.js"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Inter+Tight:wght@700;800&display=swap">
         <link rel="stylesheet" href="styles/booking.css">
         <link rel="stylesheet" href="styles/booking-step.css">
         <script src="scripts/booking.js" defer></script>
+        <link rel="stylesheet" href="../../localization.css">
     </head>
     <body>
         <header class="flow-header">
-            <a href="../../index.html" aria-label="FORM Dental Studio home">
-                <img src="../../assets/logo/form-wordmark.svg" alt="FORM Dental Studio">
+            <a href="../../index.html" aria-label="FORM Dental Studio home" data-i18n-aria-label="footer.form-dental-studio-home">
+                <img src="../../assets/logo/form-wordmark.svg" alt="FORM Dental Studio" data-i18n-alt="index.form-dental-studio">
             </a>
-            <a class="return-link" href="../../index.html#appointments">Return to the landing page</a>
+            <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language.label" dir="ltr" hidden>
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+                    <button type="button" data-language="ar" lang="ar" aria-label="العربية" aria-pressed="false">AR</button>
+                </div>
+                <a class="return-link" href="../../index.html#appointments" data-i18n="booking.return-to-the-landing-page">Return to the landing page</a>
         </header>
 
         <main class="flow-shell">
-            <ol class="stepper" aria-label="Appointment request progress">
-                <li class="is-current" aria-current="step"><span>1</span><strong>Visit</strong></li>
-                <li><span>2</span><strong>Your details</strong></li>
-                <li><span>3</span><strong>Review</strong></li>
+            <ol class="stepper" aria-label="Appointment request progress" data-i18n-aria-label="booking.appointment-request-progress">
+                <li class="is-current" aria-current="step"><span>1</span><strong data-i18n="booking.visit">Visit</strong></li>
+                <li><span>2</span><strong data-i18n="booking.your-details">Your details</strong></li>
+                <li><span>3</span><strong data-i18n="booking.review">Review</strong></li>
             </ol>
 
             <section class="booking-card" aria-labelledby="flow-title">
-                <p class="eyebrow">Appointment request · Step 1 of 3</p>
-                <h1 id="flow-title">Plan your visit</h1>
-                <p class="intro">Tell us what you’re looking for. This portfolio demo does not send appointment details.</p>
+                <p class="eyebrow" data-i18n="booking.appointment-request-step-1-of-3">Appointment request · Step 1 of 3</p>
+                <h1 id="flow-title" data-i18n="booking.plan-your-visit">Plan your visit</h1>
+                <p class="intro" data-i18n="booking.tell-us-what-you-re-looking">Tell us what you’re looking for. This portfolio demo does not send appointment details.</p>
 
                 <form id="booking-form" class="flow-form">
                     <div class="field">
-                        <label for="treatment">Preferred treatment</label>
+                        <label for="treatment" data-i18n="appointments.preferred-treatment">Preferred treatment</label>
                         <select id="treatment" name="preferredTreatment" required>
-                            <option value="" selected disabled>Select a treatment</option>
-                            <option>General dentistry</option>
-                            <option>Cosmetic dentistry</option>
-                            <option>Teeth whitening</option>
-                            <option>Orthodontics</option>
-                            <option>Dental implants</option>
-                            <option>Pediatric dentistry</option>
+                            <option value="" selected disabled data-i18n="booking.select-a-treatment">Select a treatment</option>
+                            <option data-i18n="what-we-do.general-dentistry" value="General dentistry">General dentistry</option>
+                            <option data-i18n="what-we-do.cosmetic-dentistry" value="Cosmetic dentistry">Cosmetic dentistry</option>
+                            <option data-i18n="what-we-do.teeth-whitening" value="Teeth whitening">Teeth whitening</option>
+                            <option data-i18n="what-we-do.orthodontics" value="Orthodontics">Orthodontics</option>
+                            <option data-i18n="what-we-do.dental-implants" value="Dental implants">Dental implants</option>
+                            <option data-i18n="what-we-do.pediatric-dentistry" value="Pediatric dentistry">Pediatric dentistry</option>
                         </select>
                     </div>
                     <div class="field">
-                        <label for="date">Preferred appointment date</label>
+                        <label for="date" data-i18n="appointments.preferred-appointment-date">Preferred appointment date</label>
                         <input id="date" name="preferredDate" type="date" required>
                     </div>
                     <div class="field field-wide">
-                        <label for="message">Anything we should know? <span>Optional</span></label>
-                        <textarea id="message" name="message" rows="3" placeholder="Share a question or a little context"></textarea>
+                        <label for="message"><span data-i18n="booking.anything-we-should-know">Anything we should know?</span> <span data-i18n="booking.optional">Optional</span></label>
+                        <textarea id="message" name="message" dir="auto" rows="3" placeholder="Share a question or a little context" data-i18n-placeholder="booking.share-a-question-or-a-little"></textarea>
                     </div>
                     <p class="form-note" id="flow-error" role="alert"></p>
                     <div class="form-actions">
-                        <a class="button button-secondary" href="../../index.html#appointments">Cancel</a>
-                        <button class="button button-primary" type="submit">Continue <span class="arrow" aria-hidden="true">→</span></button>
+                        <a class="button button-secondary" href="../../index.html#appointments" data-i18n="booking.cancel">Cancel</a>
+                        <button class="button button-primary" type="submit"><span data-i18n="booking.continue">Continue</span> <span class="arrow" aria-hidden="true">→</span></button>
                     </div>
                 </form>
 
-                <p class="privacy-note">Sample flow only. <a href="../../index.html#appointments">Read about the demo</a>.</p>
+                <p class="privacy-note"><span data-i18n="booking.sample-flow-only">Sample flow only.</span> <a href="../../index.html#appointments" data-i18n="booking.read-about-the-demo">Read about the demo</a>.</p>
             </section>
         </main>
     </body>

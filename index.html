@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" dir="ltr">
     <head>
 
-        <title>
+        <title data-i18n="index.form-dental-studio">
             FORM Dental Studio
         </title>
 
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Thoughtful, contemporary dental care at FORM Dental Studio in New Cairo.">
+        <meta name="description" content="Thoughtful, contemporary dental care at FORM Dental Studio in New Cairo." data-i18n-content="index.thoughtful-contemporary-dental-care-at-form">
 
+        <script src="i18n.js"></script>
+        <script defer src="locales/en.js"></script>
+        <script defer src="locales/ar.js"></script>
+        <script defer src="appointment-summary.js"></script>
+        <script defer src="script.js"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Inter+Tight:wght@700;800&display=swap">
         <link rel="stylesheet" href="style.css">
 
+        <link rel="stylesheet" href="localization.css">
     </head>
 
     <body>
@@ -24,67 +30,71 @@
 
             <nav> 
                 <div class="logo">
-                    <img src="assets/logo/form-wordmark.svg" alt="FORM Dental Studio">
+                    <img src="assets/logo/form-wordmark.svg" alt="FORM Dental Studio" data-i18n-alt="index.form-dental-studio">
                 </div>
                 <ul class="nav-links">
                     <li>
-                        <a href="#hero-page">
+                        <a href="#hero-page" data-i18n="nav.home">
                             Home
                         </a>
                     </li>
                     <li>
-                        <a href="#the-form-approach">
+                        <a href="#the-form-approach" data-i18n="nav.about">
                             About
                         </a>
                     </li>
                     <li>
-                        <a href="#what-we-do">
+                        <a href="#what-we-do" data-i18n="nav.treatments">
                             Treatments
                         </a>
                     </li>
                     <li>
-                        <a href="#inside-form">
+                        <a href="#inside-form" data-i18n="nav.our-studio">
                             Our Studio
                         </a>
                     </li>
                     <li>
-                        <a href="#visit-form">
+                        <a href="#visit-form" data-i18n="nav.contact">
                             Contact
                         </a>
                     </li>
                 </ul>
+                <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language.label" dir="ltr" hidden>
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+                    <button type="button" data-language="ar" lang="ar" aria-label="العربية" aria-pressed="false">AR</button>
+                </div>
                 <a class="cta-button" href="#appointments">
-                    Book A Visit <span class="arrow" aria-hidden="true">↗</span>
+                    <span data-i18n="nav.book-a-visit">Book A Visit</span> <span class="arrow" aria-hidden="true">↗</span>
                 </a>
             </nav>
 
             <section class="hero-page" id="hero-page">
 
                 <div class="hero-text-wrapper">
-                    <p class="hero-eyebrow">
+                    <p class="hero-eyebrow" data-i18n="hero-page.contemporary-dental-care-new-cairo">
                         CONTEMPORARY DENTAL CARE / NEW CAIRO
                     </p>
                     <h1 class="hero-title">
-                        YOUR SMILE.<br>
-                        YOUR FORM.
+                        <span data-i18n="hero-page.your-smile">YOUR SMILE.</span><br>
+                        <span data-i18n="hero-page.your-form">YOUR FORM.</span>
                     </h1>
-                    <p class="hero-description">
+                    <p class="hero-description" data-i18n="hero-page.modern-dentistry-designed-around-you-thoughtful">
                         Modern dentistry designed around you. Thoughtful care, advanced treatment, and a better experience from your first visit.
                     </p>
                     <div class="hero-buttons">
                         <a class="cta-button" href="#appointments">
-                            BOOK YOUR VISIT <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="hero-page.book-your-visit">BOOK YOUR VISIT</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                         <a href="#what-we-do" class="explore-link">
-                            EXPLORE TREATMENTS <span class="arrow" aria-hidden="true">↓</span>
+                            <span data-i18n="hero-page.explore-treatments">EXPLORE TREATMENTS</span> <span class="arrow" aria-hidden="true">↓</span>
                         </a>
                     </div>
-                    <p class="hero-stats">
+                    <p class="hero-stats" data-i18n="hero-page.3-clinicians-6-treatment-areas">
                         3 clinicians / 6 treatment areas
                     </p>
                 </div>
                 <div class="hero-image">
-                    <img src="assets/images/hero-smile-portrait.jpg" alt="Smiling patient" class="hero-img">
+                    <img src="assets/images/hero-smile-portrait.jpg" alt="Smiling patient" class="hero-img" data-i18n-alt="hero-page.smiling-patient">
                 </div>
 
             </section>
@@ -95,14 +105,14 @@
 
             <section class="the-form-approach" id="the-form-approach">
 
-                <p>
+                <p data-i18n="the-form-approach.01-the-form-approach">
                     01 / THE FORM APPROACH
                 </p>
                 <h2>
-                    DENTISTRY SHOULD<br>
-                    FEEL DIFFERENT.
+                    <span data-i18n="the-form-approach.dentistry-should">DENTISTRY SHOULD</span><br>
+                    <span data-i18n="the-form-approach.feel-different">FEEL DIFFERENT.</span>
                 </h2>
-                <p>
+                <p data-i18n="the-form-approach.a-clinic-can-feel-considered-from">
                     A clinic can feel considered from the moment you walk in. At FORM, the conversation comes first.
                 </p>
                 <div class="approach-items">
@@ -111,15 +121,15 @@
                             <p>
                                 01
                             </p>
-                            <h3>
+                            <h3 data-i18n="the-form-approach.consultation">
                                 Consultation
                             </h3>
-                            <p>
+                            <p data-i18n="the-form-approach.we-start-with-your-questions-your">
                                 We start with your questions, your history and the things you want to change.
                             </p>
                         </div>
                         <a href="#appointments">
-                            Explore <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="the-form-approach.explore">Explore</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
                     <article class="approach-card">
@@ -127,15 +137,15 @@
                             <p>
                                 02
                             </p>
-                            <h3>
+                            <h3 data-i18n="the-form-approach.precision-in-every-detail">
                                 Precision in every detail
                             </h3>
-                            <p>
+                            <p data-i18n="the-form-approach.your-examination-and-treatment-options-are">
                                 Your examination and treatment options are explained in plain language.
                             </p>
                         </div>
                         <a href="#the-difference">
-                            Explore <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="the-form-approach.explore">Explore</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
                     <article class="approach-card">
@@ -143,15 +153,15 @@
                             <p>
                                 03
                             </p>
-                            <h3>
+                            <h3 data-i18n="the-form-approach.comfort-throughout">
                                 Comfort throughout
                             </h3>
-                            <p>
+                            <p data-i18n="the-form-approach.tell-us-what-helps-you-feel">
                                 Tell us what helps you feel at ease. We'll make space for pauses and questions.
                             </p>
                         </div>
                         <a href="#inside-form">
-                            Explore <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="the-form-approach.explore">Explore</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
                     
@@ -161,119 +171,119 @@
 
             <section class="what-we-do" id="what-we-do">
 
-                <p>
+                <p data-i18n="what-we-do.02-what-we-do">
                     02 / WHAT WE DO
                 </p>
                 <h2>
-                    EVERY SMILE HAS <br>
-                    ITS OWN STORY.
+                    <span data-i18n="what-we-do.every-smile-has">EVERY SMILE HAS</span> <br>
+                    <span data-i18n="what-we-do.its-own-story">ITS OWN STORY.</span>
                 </h2>
                 <div class="what-we-do-items">
                     <article id="general-dentistry">
-                        <img src="assets/images/treatment-general-dentistry.jpg" alt="Dentist discussing general dental care" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-general-dentistry.jpg" alt="Dentist discussing general dental care" class="what-we-do-card-image" data-i18n-alt="what-we-do.dentist-discussing-general-dental-care">
                         <div class="what-we-do-item-content">
                             <p>
                                 01
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.general-dentistry">
                                 General dentistry
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.examinations-hygiene-visits-and-a-plan">
                                 Examinations, hygiene visits and a plan for everyday care.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-general">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
 
                     <article id="cosmetic-dentistry">
-                        <img src="assets/images/treatment-cosmetic-dentistry.jpg" alt="Dental shade guide for cosmetic dentistry" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-cosmetic-dentistry.jpg" alt="Dental shade guide for cosmetic dentistry" class="what-we-do-card-image" data-i18n-alt="what-we-do.dental-shade-guide-for-cosmetic-dentistry">
                         <div class="what-we-do-item-content">
                             <p>
                                 02
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.cosmetic-dentistry">
                                 Cosmetic dentistry
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.explore-changes-to-the-shape-shade">
                                 Explore changes to the shape, shade, or proportions of your smile.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-cosmetic">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
 
                     <article id="teeth-whitening">
-                        <img src="assets/images/treatment-teeth-whitening.jpg" alt="Close-up of a bright smile" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-teeth-whitening.jpg" alt="Close-up of a bright smile" class="what-we-do-card-image" data-i18n-alt="what-we-do.close-up-of-a-bright-smile">
                         <div class="what-we-do-item-content">
                             <p>
                                 03
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.teeth-whitening">
                                 Teeth whitening
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.discuss-professional-whitening-and-the-shade">
                                 Discuss professional whitening and the shade you have in mind.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-whitening">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
 
                     <article id="orthodontics">
-                        <img src="assets/images/treatment-orthodontics.jpg" alt="Clear orthodontic aligners" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-orthodontics.jpg" alt="Clear orthodontic aligners" class="what-we-do-card-image" data-i18n-alt="what-we-do.clear-orthodontic-aligners">
                         <div class="what-we-do-item-content">
                             <p>
                                 04
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.orthodontics">
                                 Orthodontics
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.braces-and-clear-aligners-with-guidance">
                                 Braces and clear aligners, with guidance on what suits you.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-orthodontics">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
 
                     <article id="dental-implants">
-                        <img src="assets/images/treatment-dental-implants.jpg" alt="Dental implant equipment" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-dental-implants.jpg" alt="Dental implant equipment" class="what-we-do-card-image" data-i18n-alt="what-we-do.dental-implant-equipment">
                         <div class="what-we-do-item-content">
                             <p>
                                 05
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.dental-implants">
                                 Dental implants
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.explore-ways-to-restore-a-missing">
                                 Explore ways to restore a missing tooth and your bite.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-implants">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>
 
                     <article id="pediatric-dentistry">
-                        <img src="assets/images/treatment-pediatric-dentistry.jpg" alt="Comfortable treatment room for pediatric dentistry" class="what-we-do-card-image">
+                        <img src="assets/images/treatment-pediatric-dentistry.jpg" alt="Comfortable treatment room for pediatric dentistry" class="what-we-do-card-image" data-i18n-alt="what-we-do.comfortable-treatment-room-for-pediatric-dentistry">
                         <div class="what-we-do-item-content">
                             <p>
                                 06
                             </p>
-                            <h3>
+                            <h3 data-i18n="what-we-do.pediatric-dentistry">
                                 Pediatric dentistry
                             </h3>
-                            <p>
+                            <p data-i18n="what-we-do.friendly-first-visits-and-preventive-care">
                                 Friendly first visits and preventive care for growing smiles.
                             </p>
                         </div>
                         <a href="#detail-dialog" data-detail="treatment-pediatric">
-                            Explore treatment <span class="arrow" aria-hidden="true">→</span>
+                            <span data-i18n="what-we-do.explore-treatment">Explore treatment</span> <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </article>           
                 </div>
@@ -283,51 +293,51 @@
             <section class="the-difference" id="the-difference">
 
                 <div class="the-difference-image">
-                    <img src="assets/images/difference-consultation.jpg" alt="Dentist consulting with a patient">
+                    <img src="assets/images/difference-consultation.jpg" alt="Dentist consulting with a patient" data-i18n-alt="the-difference.dentist-consulting-with-a-patient">
                 </div>
                 <div class="the-difference-text" id="the-difference-text">
-                    <p>
+                    <p data-i18n="the-difference.03-the-difference">
                         03 / THE DIFFERENCE
                     </p>
                     <h2>
-                        MORE THAN JUST A<br>
-                        DENTAL VISIT.
+                        <span data-i18n="the-difference.more-than-just-a">MORE THAN JUST A</span><br>
+                        <span data-i18n="the-difference.dental-visit">DENTAL VISIT.</span>
                     </h2>
                 </div>
                 <div class="the-difference-cards">
 
                     <article>
-                        <p>
+                        <p data-i18n="the-difference.patient-first-care">
                             Patient-first care
                         </p>
-                        <p>
+                        <p data-i18n="the-difference.your-priorities-set-the-agenda">
                             Your priorities set the agenda.
                         </p>
                     </article>
 
                     <article>
-                        <p>
+                        <p data-i18n="the-difference.modern-technology">
                             Modern technology
                         </p>
-                        <p>
+                        <p data-i18n="the-difference.scans-and-images-help-us-explain">
                             Scans and images help us explain what we see.
                         </p>
                     </article>
 
                     <article>
-                        <p>
+                        <p data-i18n="the-difference.a-personal-plan">
                             A personal plan
                         </p>
-                        <p>
+                        <p data-i18n="the-difference.review-the-options-timing-and-costs">
                             Review the options, timing, and costs together.
                         </p>
                     </article>
 
                     <article>
-                        <p>
+                        <p data-i18n="the-difference.room-to-relax">
                             Room to relax
                         </p>
-                        <p>
+                        <p data-i18n="the-difference.private-rooms-and-an-unhurried-welcome">
                             Private rooms and an unhurried welcome.
                         </p>
                     </article>
@@ -339,68 +349,68 @@
             <section class="the-people" id="the-people">
 
                 <div>
-                    <p>
+                    <p data-i18n="the-people.04-the-people">
                         04 / THE PEOPLE
                     </p>
                     <h2>
-                        GOOD CARE STARTS<br>
-                        WITH GOOD PEOPLE.
+                        <span data-i18n="the-people.good-care-starts">GOOD CARE STARTS</span><br>
+                        <span data-i18n="the-people.with-good-people">WITH GOOD PEOPLE.</span>
                     </h2>
                 </div>
 
                 <div class="the-people-cards">
 
                     <article class="the-people-card">
-                        <img src="assets/images/dr-omar-hassan.jpg" alt="Dr. Omar Hassan" class="dr-omar-hassan-image">
-                        <h3>
+                        <img src="assets/images/dr-omar-hassan.jpg" alt="Dr. Omar Hassan" class="dr-omar-hassan-image" data-i18n-alt="the-people.dr-omar-hassan">
+                        <h3 data-i18n="the-people.dr-omar-hassan">
                             Dr. Omar Hassan
                         </h3>
-                        <p>
+                        <p data-i18n="the-people.general-cosmetic-dentist">
                             General & Cosmetic Dentist
                         </p>
-                        <p>
+                        <p data-i18n="the-people.omar-starts-with-what-you-want">
                             Omar starts with what you want to change and what you want to keep.
                         </p>
                         <a href="#detail-dialog" data-detail="doctor-omar">
-                            View profile <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="the-people.view-profile">View profile</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                     </article>
 
                     <article class="the-people-card">
-                        <img src="assets/images/dr-lina-adel.jpg" alt="Dr. Lina Adel" class="dr-lina-adel-image">
-                        <h3>
+                        <img src="assets/images/dr-lina-adel.jpg" alt="Dr. Lina Adel" class="dr-lina-adel-image" data-i18n-alt="the-people.dr-lina-adel">
+                        <h3 data-i18n="the-people.dr-lina-adel">
                             Dr. Lina Adel
                         </h3>
-                        <p>
+                        <p data-i18n="the-people.orthodontist">
                             Orthodontist
                         </p>
-                        <p>
+                        <p data-i18n="the-people.lina-makes-the-choices-around-braces">
                             Lina makes the choices around braces and aligners easier to understand.
                         </p>
                         <a href="#detail-dialog" data-detail="doctor-lina">
-                            View profile <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="the-people.view-profile">View profile</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                     </article>
 
                     <article class="the-people-card">
-                        <img src="assets/images/dr-youssef-nabil.jpg" alt="Dr. Youssef Nabil" class="dr-youssef-nabil-image">
-                        <h3>
+                        <img src="assets/images/dr-youssef-nabil.jpg" alt="Dr. Youssef Nabil" class="dr-youssef-nabil-image" data-i18n-alt="the-people.dr-youssef-nabil">
+                        <h3 data-i18n="the-people.dr-youssef-nabil">
                             Dr. Youssef Nabil
                         </h3>
-                        <p>
+                        <p data-i18n="the-people.restorative-dentist">
                             Restorative Dentist
                         </p>
-                        <p>
+                        <p data-i18n="the-people.youssef-helps-patients-weigh-options-for">
                             Youssef helps patients weigh options for repairing or replacing teeth. 
                         </p>
                         <a href="#detail-dialog" data-detail="doctor-youssef">
-                            View profile <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="the-people.view-profile">View profile</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                     </article>
 
                 </div>
                 <div>
-                    <p>
+                    <p data-i18n="the-people.fictional-clinicians-and-role-descriptions-for">
                         Fictional clinicians and role descriptions for this portfolio project
                     </p>
                 </div>
@@ -410,47 +420,47 @@
             <section class="inside-form" id="inside-form">
 
                 <div>
-                    <p>
+                    <p data-i18n="inside-form.05-inside-form">
                         05 / INSIDE FORM
                     </p>
                     <h2>
-                        DESIGNED TO MAKE<br>
-                        YOU FEEL AT EASE.
+                        <span data-i18n="inside-form.designed-to-make">DESIGNED TO MAKE</span><br>
+                        <span data-i18n="inside-form.you-feel-at-ease">YOU FEEL AT EASE.</span>
                     </h2>
                 </div>
                 <div>
 
                     <article>
-                        <img src="assets/images/studio-reception.jpg" alt="FORM Dental Studio reception">
-                        <p>
+                        <img src="assets/images/studio-reception.jpg" alt="FORM Dental Studio reception" data-i18n-alt="inside-form.form-dental-studio-reception">
+                        <p data-i18n="inside-form.reception">
                             RECEPTION
                         </p>
                     </article>
 
                     <article>
-                        <img src="assets/images/studio-consultation-room.jpg" alt="Consultation room">
-                        <p>
+                        <img src="assets/images/studio-consultation-room.jpg" alt="Consultation room" data-i18n-alt="inside-form.consultation-room">
+                        <p data-i18n="inside-form.consultation-room-2">
                             CONSULTATION ROOM
                         </p>
                     </article>
 
                     <article>
-                        <img src="assets/images/studio-treatment-room.jpg" alt="Dental treatment room">
-                        <p>
+                        <img src="assets/images/studio-treatment-room.jpg" alt="Dental treatment room" data-i18n-alt="inside-form.dental-treatment-room">
+                        <p data-i18n="inside-form.treatment-room">
                             TREATMENT ROOM
                         </p>
                     </article>
 
                     <article>
-                        <img src="assets/images/studio-dental-equipment.jpg" alt="Modern dental equipment">
-                        <p>
+                        <img src="assets/images/studio-dental-equipment.jpg" alt="Modern dental equipment" data-i18n-alt="inside-form.modern-dental-equipment">
+                        <p data-i18n="inside-form.dental-equipment">
                             DENTAL EQUIPMENT
                         </p>
                     </article>
 
                     <article>
-                        <img src="assets/images/studio-waiting-area.jpg" alt="FORM Dental Studio waiting area">
-                        <p>
+                        <img src="assets/images/studio-waiting-area.jpg" alt="FORM Dental Studio waiting area" data-i18n-alt="inside-form.form-dental-studio-waiting-area">
+                        <p data-i18n="inside-form.waiting-area">
                             WAITING AREA
                         </p>
                     </article>
@@ -462,37 +472,37 @@
             <section class="the-results" id="the-results">
 
                 <div class="the-results-text">
-                    <p>
+                    <p data-i18n="the-results.06-the-results">
                         06 / THE RESULTS
                     </p>
                     <h2>
-                        SMALL DETAILS.<br>
-                        BIG DIFFERENCE.
+                        <span data-i18n="the-results.small-details">SMALL DETAILS.</span><br>
+                        <span data-i18n="the-results.big-difference">BIG DIFFERENCE.</span>
                     </h2>
-                    <p>
-                        <img src="assets/images/results-disclaimer-text.jpg" alt="Fictional, AI-generated comparisons for this portfolio. Both cases depict illustrative changes rather than patient outcomes.">
+                    <p data-i18n="the-results.fictional-ai-generated-comparisons-for-this">
+                        Fictional, AI-generated comparisons for this portfolio. Both cases depict illustrative changes rather than patient outcomes.
                     </p>
                 </div>
                 <div class="the-results-cards">
 
                     <article class="the-results-card">
                         <div class="the-results-card-before">
-                            <img src="assets/images/result-whitening-before.jpg" alt="Smile before whitening">
-                            <p>
+                            <img src="assets/images/result-whitening-before.jpg" alt="Smile before whitening" data-i18n-alt="the-results.smile-before-whitening">
+                            <p data-i18n="the-results.before">
                                 BEFORE
                             </p>
                         </div>
                         <div class="the-results-card-after">
-                            <img src="assets/images/result-whitening-after.jpg" alt="Smile after whitening">
-                            <p>
+                            <img src="assets/images/result-whitening-after.jpg" alt="Smile after whitening" data-i18n-alt="the-results.smile-after-whitening">
+                            <p data-i18n="the-results.after">
                                 AFTER
                             </p>
                         </div>
                         <div>
-                            <h4>
+                            <h4 data-i18n="the-results.01-smile-whitening">
                                 01 / SMILE WHITENING
                             </h4>
-                            <p>
+                            <p data-i18n="the-results.a-subtle-shift-in-shade-illustrated">
                                 A subtle shift in shade, illustrated under matching light.
                             </p>
                         </div>
@@ -500,22 +510,22 @@
 
                     <article class="the-results-card">
                         <div class="the-results-card-before">
-                            <img src="assets/images/result-alignment-before.jpg" alt="Teeth before orthodontic alignment">
-                            <p>
+                            <img src="assets/images/result-alignment-before.jpg" alt="Teeth before orthodontic alignment" data-i18n-alt="the-results.teeth-before-orthodontic-alignment">
+                            <p data-i18n="the-results.before">
                                 BEFORE
                             </p>
                         </div>
                         <div class="the-results-card-after">
-                            <img src="assets/images/result-alignment-after.jpg" alt="Teeth after orthodontic alignment">
-                            <p>
+                            <img src="assets/images/result-alignment-after.jpg" alt="Teeth after orthodontic alignment" data-i18n-alt="the-results.teeth-after-orthodontic-alignment">
+                            <p data-i18n="the-results.after">
                                 AFTER
                             </p>
                         </div>
                         <div>
-                            <h4>
+                            <h4 data-i18n="the-results.02-orthodontic-alignment">
                                 02 / ORTHODONTIC ALIGNMENT
                             </h4>
-                            <p>
+                            <p data-i18n="the-results.a-comparison-showing-a-small-change">
                                 A comparison showing a small change in front-tooth alignment.
                             </p>
                         </div>
@@ -528,12 +538,12 @@
             <section class="kind-words" id="kind-words">
 
                 <div class="kind-words-text">
-                    <p>
+                    <p data-i18n="kind-words.07-kind-words">
                         07 / KIND WORDS
                     </p>
                     <h2>
-                        THE BEST PART<br>
-                        WHAT WE DO.
+                        <span data-i18n="kind-words.the-best-part">THE BEST PART</span><br>
+                        <span data-i18n="kind-words.what-we-do">WHAT WE DO.</span>
                     </h2>
                 </div>
                 <div class="kind-words-cards">
@@ -544,14 +554,14 @@
                             <p class="stars">
                                 ★★★★★
                             </p>
-                            <p class="patient-review">
+                            <p class="patient-review" data-i18n="kind-words.i-was-nervous-about-the-procedure">
                                 "I was nervous about the procedure, but the team made me feel comfortable and informed every step of the way. The results speak for themselves — I couldn’t be happier!"
                             </p>
                             <div class="reviewer-info">
-                                <h4>
+                                <h4 data-i18n="kind-words.maha-t">
                                     Maha T.
                                 </h4>
-                                <p>
+                                <p data-i18n="what-we-do.general-dentistry">
                                     General dentistry
                                 </p>
                             </div>
@@ -565,14 +575,14 @@
                             <p class="stars">
                                 ★★★★★
                             </p>
-                            <p class="patient-review">
+                            <p class="patient-review" data-i18n="kind-words.i-came-in-with-a-list">
                                 "I came in with a list of questions about aligners. I left with answers and time to think."
                             </p>
                             <div class="reviewer-info">
-                                <h4>
+                                <h4 data-i18n="kind-words.karim-a">
                                     Karim A.
                                 </h4>
-                                <p>
+                                <p data-i18n="what-we-do.orthodontics">
                                     Orthodontics
                                 </p>
                             </div>
@@ -586,14 +596,14 @@
                             <p class="stars">
                                 ★★★★★
                             </p>
-                            <p class="patient-review">
+                            <p class="patient-review" data-i18n="kind-words.form-made-sure-i-understood-every">
                                 "FORM made sure I understood every step of my implant journey, from the scan to the final placement. I appreciated having a clear timeline and feeling supported throughout the process."
                             </p>
                             <div class="reviewer-info">
-                                <h4>
+                                <h4 data-i18n="kind-words.osama-h">
                                     Osama H.
                                 </h4>
-                                <p>
+                                <p data-i18n="kind-words.implants">
                                     Implants
                                 </p>
                             </div>
@@ -602,7 +612,7 @@
                     </article>
 
                 </div>
-                <p class="reviews-disclaimer">
+                <p class="reviews-disclaimer" data-i18n="kind-words.fictional-reviews-created-for-this-portfolio">
                     Fictional reviews created for this portfolio concept.
                 </p>
             </section>
@@ -610,67 +620,67 @@
             <section class="appointments" id="appointments">
 
                 <div class="appointments-text">
-                    <p>
+                    <p data-i18n="appointments.08-appointment">
                         08 / APPOINTMENT
                     </p>
                     <h2>
-                        READY FOR A <br>
-                        BETTER SMILE
+                        <span data-i18n="appointments.ready-for-a">READY FOR A</span> <br>
+                        <span data-i18n="appointments.better-smile">BETTER SMILE</span>
                     </h2>
-                    <p>
+                    <p data-i18n="appointments.your-next-step-starts-with-a">
                         Your next step starts with a conversation. Book your first visit with FORM.
                     </p>
-                    <a class="contact-link" href="#detail-dialog" data-detail="reception">
+                    <a class="contact-link" href="#detail-dialog" data-detail="reception" dir="ltr">
                         +20 10 XXXX XXXX
                     </a>
                 </div>
 
                 <form id="appointment-form" aria-describedby="appointment-form-note">
-                    <h3>Request an appointment</h3>
+                    <h3 data-i18n="appointments.request-an-appointment">Request an appointment</h3>
                     <div class="appointment-fields">
                         <div class="form-field">
-                            <label for="full-name">Full name</label>
-                            <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Your full name" required>
+                            <label for="full-name" data-i18n="appointments.full-name">Full name</label>
+                            <input id="full-name" name="fullName" dir="auto" type="text" autocomplete="name" placeholder="Your full name" required data-i18n-placeholder="appointments.your-full-name">
                         </div>
                         <div class="form-field">
-                            <label for="phone-number">Phone number</label>
-                            <input id="phone-number" name="phone" type="tel" autocomplete="tel" placeholder="+20" required>
+                            <label for="phone-number" data-i18n="appointments.phone-number">Phone number</label>
+                            <input id="phone-number" name="phone" dir="ltr" type="tel" autocomplete="tel" placeholder="+20" required>
                         </div>
                         <div class="form-field">
-                            <label for="email-address">Email address</label>
-                            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                            <label for="email-address" data-i18n="appointments.email-address">Email address</label>
+                            <input id="email-address" name="email" dir="ltr" type="email" autocomplete="email" placeholder="you@example.com" required>
                         </div>
                         <div class="form-field">
-                            <label for="preferred-treatment">Preferred treatment</label>
+                            <label for="preferred-treatment" data-i18n="appointments.preferred-treatment">Preferred treatment</label>
                             <select id="preferred-treatment" name="preferredTreatment" required>
-                                <option value="" selected disabled>Select treatment</option>
-                                <option value="General dentistry">General dentistry</option>
-                                <option value="Cosmetic dentistry">Cosmetic dentistry</option>
-                                <option value="Teeth whitening">Teeth whitening</option>
-                                <option value="Orthodontics">Orthodontics</option>
-                                <option value="Dental implants">Dental implants</option>
-                                <option value="Pediatric dentistry">Pediatric dentistry</option>
+                                <option value="" selected disabled data-i18n="appointments.select-treatment">Select treatment</option>
+                                <option value="General dentistry" data-i18n="what-we-do.general-dentistry">General dentistry</option>
+                                <option value="Cosmetic dentistry" data-i18n="what-we-do.cosmetic-dentistry">Cosmetic dentistry</option>
+                                <option value="Teeth whitening" data-i18n="what-we-do.teeth-whitening">Teeth whitening</option>
+                                <option value="Orthodontics" data-i18n="what-we-do.orthodontics">Orthodontics</option>
+                                <option value="Dental implants" data-i18n="what-we-do.dental-implants">Dental implants</option>
+                                <option value="Pediatric dentistry" data-i18n="what-we-do.pediatric-dentistry">Pediatric dentistry</option>
                             </select>
                         </div>
                         <div class="form-field">
-                            <label for="preferred-date">Preferred appointment date</label>
+                            <label for="preferred-date" data-i18n="appointments.preferred-appointment-date">Preferred appointment date</label>
                             <input id="preferred-date" name="preferredDate" type="date" required>
                         </div>
                         <div class="form-field form-field-wide">
-                            <label for="appointment-message">Additional message <span>(optional)</span></label>
-                            <textarea id="appointment-message" name="message" placeholder="Anything else?"></textarea>
+                            <label for="appointment-message"><span data-i18n="appointments.additional-message">Additional message</span> <span data-i18n="appointments.optional">(optional)</span></label>
+                            <textarea id="appointment-message" name="message" dir="auto" placeholder="Anything else?" data-i18n-placeholder="appointments.anything-else"></textarea>
                         </div>
                     </div>
                     <p id="appointment-form-note">
-                        Portfolio demo only. No appointment details are sent.
-                        <button class="inline-link" type="button" data-detail="request-help">Check your details</button>
-                        <button class="inline-link" type="button" data-detail="privacy">Privacy</button>
+                        <span data-i18n="appointments.portfolio-demo-only-no-appointment-details">Portfolio demo only. No appointment details are sent.</span>
+                        <button class="inline-link" type="button" data-detail="request-help" data-i18n="appointments.check-your-details">Check your details</button>
+                        <button class="inline-link" type="button" data-detail="privacy" data-i18n="appointments.privacy">Privacy</button>
                     </p>
                     <button class="submit-btn" type="submit">
-                        REVIEW YOUR VISIT <span class="arrow" aria-hidden="true">↗</span>
+                        <span data-i18n="appointments.review-your-visit">REVIEW YOUR VISIT</span> <span class="arrow" aria-hidden="true">↗</span>
                     </button>
                     <a class="booking-flow-link" href="pages/booking/booking.html">
-                        Use the step-by-step request <span class="arrow" aria-hidden="true">→</span>
+                        <span data-i18n="appointments.use-the-step-by-step-request">Use the step-by-step request</span> <span class="arrow" aria-hidden="true">→</span>
                     </a>
                 </form>
 
@@ -678,14 +688,14 @@
 
             <section class="patient-information">
 
-                <p>
+                <p data-i18n="index.09-patient-information">
                     09 / PATIENT INFORMATION
                 </p>
                 <h2>
-                    GOOD <br>
-                    QUESTIONS <br>
-                    CLEAR <br>
-                    ANSWERS.
+                    <span data-i18n="index.good">GOOD</span> <br>
+                    <span data-i18n="index.questions">QUESTIONS</span> <br>
+                    <span data-i18n="index.clear">CLEAR</span> <br>
+                    <span data-i18n="index.answers">ANSWERS.</span>
                 </h2>
                 <div class="common-questions-container">
 
@@ -697,14 +707,14 @@
                                 aria-expanded="true"
                                 aria-controls="answer-1"
                             >
-                                <span>
+                                <span data-i18n="index.how-can-i-book-my-first">
                                     How can I book my first appointment?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">−</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-1">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.use-the-appointment-request-form-or">
                                 Use the appointment request form or contact the clinic by phone or WhatsApp. The team will confirm the available time with you.
                             </p>
                         </div>
@@ -718,14 +728,14 @@
                                 aria-expanded="false"
                                 aria-controls="answer-2"
                             >
-                                <span>
+                                <span data-i18n="index.what-should-i-expect-during-my">
                                     What should I expect during my first visit?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">+</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-2">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.your-first-visit-includes-a-comprehensive">
                                 Your first visit includes a comprehensive exam, digital X-rays, and a personalized treatment plan. If you have previous dental records, we recommend bringing them to help us understand your oral health history.
                             </p>
                         </div>
@@ -739,14 +749,14 @@
                                 aria-expanded="false"
                                 aria-controls="answer-3"
                             >
-                                <span>
+                                <span data-i18n="index.do-you-offer-cosmetic-dental-treatments">
                                     Do you offer cosmetic dental treatments?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">+</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-3">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.yes-our-team-can-discuss-cosmetic">
                                 Yes. Our team can discuss cosmetic options and help you choose an approach that fits your goals.
                             </p>
                         </div>
@@ -760,14 +770,14 @@
                                 aria-expanded="false"
                                 aria-controls="answer-4"
                             >
-                                <span>
+                                <span data-i18n="index.how-often-should-i-visit-the">
                                     How often should I visit the dentist?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">+</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-4">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.visit-frequency-depends-on-your-oral">
                                 Visit frequency depends on your oral health and care plan. Our clinicians can recommend a schedule after your check-up.
                             </p>
                         </div>
@@ -781,14 +791,14 @@
                                 aria-expanded="false"
                                 aria-controls="answer-5"
                             >
-                                <span>
+                                <span data-i18n="index.do-you-offer-orthodontic-consultations">
                                     Do you offer orthodontic consultations?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">+</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-5">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.yes-our-orthodontist-can-discuss-braces">
                                 Yes. Our orthodontist can discuss braces and clear aligners and help you understand your options.
                             </p>
                         </div>
@@ -802,14 +812,14 @@
                                 aria-expanded="false"
                                 aria-controls="answer-6"
                             >
-                                <span>
+                                <span data-i18n="index.where-is-form-dental-studio-located">
                                     Where is FORM Dental Studio located?
                                 </span>
                                 <span class="icon-sign" aria-hidden="true">+</span>
                             </button>
                         </h3>
                         <div class="common-questions-container-card-answer-container" id="answer-6">
-                            <p class="common-questions-container-card-answer">
+                            <p class="common-questions-container-card-answer" data-i18n="index.form-dental-studio-is-in-new">
                                 FORM Dental Studio is in New Cairo, Cairo, Egypt. See the location section for map details.
                             </p>
                         </div>
@@ -822,31 +832,31 @@
 
                 <div class="visit-form-container">
                     <div class="visit-form-container-text-container">
-                        <p>
+                        <p data-i18n="visit-form.visit-form">
                             VISIT FORM
                         </p>
                         <h2>
-                            FIND US IN <br>
-                            NEW CAIRO.
+                            <span data-i18n="visit-form.find-us-in">FIND US IN</span> <br>
+                            <span data-i18n="visit-form.new-cairo">NEW CAIRO.</span>
                         </h2>
-                        <h4>
+                        <h4 data-i18n="visit-form.new-cairo-cairo-egypt">
                             New Cairo, Cairo, EGYPT
                         </h4>
-                        <p>
+                        <p dir="ltr">
                             +20 10 XXXX XXXX
                         </p>
-                        <p>
+                        <p dir="ltr">
                             hello@formdental.example
                         </p>
                         <a href="#appointment-form">
-                            REQUEST AN APPOINTMENT <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="visit-form.request-an-appointment">REQUEST AN APPOINTMENT</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                         <a class="directions-button" href="#detail-dialog" data-detail="location">
-                            VIEW MAP <span class="arrow" aria-hidden="true">↗</span>
+                            <span data-i18n="visit-form.view-map">VIEW MAP</span> <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                     </div>
                     <div class="visit-form-container-image" id="clinic-map">
-                        <img src="assets/images/map-new-cairo.jpg" alt="Map showing FORM Dental Studio in New Cairo">
+                        <img src="assets/images/map-new-cairo.jpg" alt="Map showing FORM Dental Studio in New Cairo" data-i18n-alt="visit-form.map-showing-form-dental-studio-in">
                     </div>
                 </div>
 
@@ -858,74 +868,74 @@
 
             <div class="site-footer-inner">
                 <div class="footer-brand">
-                    <a href="#hero-page" aria-label="FORM Dental Studio home">
+                    <a href="#hero-page" aria-label="FORM Dental Studio home" data-i18n-aria-label="footer.form-dental-studio-home">
                         <img src="assets/logo/form-logo-white.svg" alt="">
                     </a>
-                    <p class="footer-tagline">
+                    <p class="footer-tagline" data-i18n="footer.dentistry-redesigned">
                         Dentistry, redesigned.
                     </p>
                 </div>
 
                 <div class="footer-content">
-                    <nav class="footer-nav" aria-label="Footer navigation">
+                    <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="nav.footer-navigation">
                         <ul>
                             <li>
-                                <a href="#hero-page">
+                                <a href="#hero-page" data-i18n="nav.home-2">
                                     HOME
                                 </a>
                             </li>
                             <li>
-                                <a href="#the-form-approach">
+                                <a href="#the-form-approach" data-i18n="nav.about-2">
                                     ABOUT
                                 </a>
                             </li>
                             <li>
-                                <a href="#what-we-do">
+                                <a href="#what-we-do" data-i18n="nav.treatments-2">
                                     TREATMENTS
                                 </a>
                             </li>
                             <li>
-                                <a href="#inside-form">
+                                <a href="#inside-form" data-i18n="nav.our-studio-2">
                                     OUR STUDIO
                                 </a>
                             </li>
                             <li>
-                                <a href="#visit-form">
+                                <a href="#visit-form" data-i18n="nav.contact-2">
                                     CONTACT
                                 </a>
                             </li>
                         </ul>
                     </nav>
 
-                    <nav class="footer-services" aria-label="Treatments">
+                    <nav class="footer-services" aria-label="Treatments" data-i18n-aria-label="nav.treatments">
                         <ul>
                             <li>
-                                <a href="#general-dentistry">
+                                <a href="#general-dentistry" data-i18n="what-we-do.general-dentistry">
                                     General dentistry
                                 </a>
                             </li>
                             <li>
-                                <a href="#cosmetic-dentistry">
+                                <a href="#cosmetic-dentistry" data-i18n="what-we-do.cosmetic-dentistry">
                                     Cosmetic dentistry
                                 </a>
                             </li>
                             <li>
-                                <a href="#teeth-whitening">
+                                <a href="#teeth-whitening" data-i18n="what-we-do.teeth-whitening">
                                     Teeth whitening
                                 </a>
                             </li>
                             <li>
-                                <a href="#orthodontics">
+                                <a href="#orthodontics" data-i18n="what-we-do.orthodontics">
                                     Orthodontics
                                 </a>
                             </li>
                             <li>
-                                <a href="#dental-implants">
+                                <a href="#dental-implants" data-i18n="what-we-do.dental-implants">
                                     Dental implants
                                 </a>
                             </li>
                             <li>
-                                <a href="#pediatric-dentistry">
+                                <a href="#pediatric-dentistry" data-i18n="what-we-do.pediatric-dentistry">
                                     Pediatric dentistry
                                 </a>
                             </li>
@@ -933,24 +943,24 @@
                     </nav>
 
                     <div class="footer-contact">
-                        <h2>NEW CAIRO, EGYPT</h2>
+                        <h2 data-i18n="footer.new-cairo-egypt">NEW CAIRO, EGYPT</h2>
                         <address>
-                            <a href="mailto:hello@formdental.example">
+                            <a href="mailto:hello@formdental.example" dir="ltr">
                                 hello@formdental.example
                             </a>
-                            <span>
+                            <span dir="ltr">
                                 +20 10 XXXX XXXX
                             </span>
                         </address>
                         <ul class="footer-social-links">
                             <li>
                                 <a href="#detail-dialog" data-detail="social">
-                                    <span aria-hidden="true">◎</span> Instagram
+                                    <span aria-hidden="true">◎</span> <span data-i18n="footer.instagram">Instagram</span>
                                 </a>
                             </li>
                             <li>
                                 <a href="#detail-dialog" data-detail="social">
-                                    <span aria-hidden="true">f</span> Facebook
+                                    <span aria-hidden="true">f</span> <span data-i18n="footer.facebook">Facebook</span>
                                 </a>
                             </li>
                         </ul>
@@ -958,13 +968,13 @@
                 </div>
 
                 <div class="footer-legal">
-                    <p>
+                    <p data-i18n="footer.2026-form-dental-studio">
                         © 2026 FORM Dental Studio
                     </p>
-                    <a href="#detail-dialog" data-detail="privacy">
+                    <a href="#detail-dialog" data-detail="privacy" data-i18n="footer.privacy-policy">
                         Privacy policy
                     </a>
-                    <a href="#detail-dialog" data-detail="terms">
+                    <a href="#detail-dialog" data-detail="terms" data-i18n="footer.terms-conditions">
                         Terms &amp; conditions
                     </a>
                 </div>
@@ -985,11 +995,11 @@
                     
                 </div>
                 <button type="button" class="detail-dialog-close" id="detail-close">
-                    Close <span aria-hidden="true">×</span>
+                    <span data-i18n="index.close">Close</span> <span aria-hidden="true">×</span>
                 </button>
             </div>
         </dialog>
 
-        <script src="script.js"></script>
+        
     </body>
 </html>

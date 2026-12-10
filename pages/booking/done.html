@@ -1,33 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="The FORM Dental Studio sample appointment request is complete.">
-        <title>Request complete | FORM Dental Studio</title>
+        <meta name="description" content="The FORM Dental Studio sample appointment request is complete." data-i18n-content="done.the-form-dental-studio-sample-appointment">
+        <title data-i18n="done.request-complete-form-dental-studio">Request complete | FORM Dental Studio</title>
+        <script src="../../i18n.js"></script>
+        <script defer src="../../locales/en.js"></script>
+        <script defer src="../../locales/ar.js"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Inter+Tight:wght@700;800&display=swap">
         <link rel="stylesheet" href="styles/booking.css">
         <link rel="stylesheet" href="styles/done.css">
         <script src="scripts/done.js" defer></script>
+        <link rel="stylesheet" href="../../localization.css">
     </head>
     <body>
         <header class="flow-header">
-            <a href="../../index.html" aria-label="FORM Dental Studio home">
-                <img src="../../assets/logo/form-wordmark.svg" alt="FORM Dental Studio">
+            <a href="../../index.html" aria-label="FORM Dental Studio home" data-i18n-aria-label="footer.form-dental-studio-home">
+                <img src="../../assets/logo/form-wordmark.svg" alt="FORM Dental Studio" data-i18n-alt="index.form-dental-studio">
             </a>
-            <a class="return-link" href="../../index.html">Return to the landing page</a>
+            <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language.label" dir="ltr" hidden>
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+                    <button type="button" data-language="ar" lang="ar" aria-label="العربية" aria-pressed="false">AR</button>
+                </div>
+                <a class="return-link" href="../../index.html" data-i18n="booking.return-to-the-landing-page">Return to the landing page</a>
         </header>
 
         <main class="flow-shell">
             <p class="form-note" id="done-error" role="alert" hidden></p>
             <section class="booking-card completion-card" aria-labelledby="flow-title">
-                <p class="eyebrow">Portfolio demo</p>
+                <p class="eyebrow" data-i18n="done.portfolio-demo">Portfolio demo</p>
                 <span class="completion-mark" aria-hidden="true">✓</span>
-                <h1 id="flow-title">Request complete.</h1>
-                <p class="intro">In a live clinic, reception would get in touch to confirm the time. This demonstration sends no patient details.</p>
-                <a class="button button-primary" href="../../index.html">Return to FORM <span class="arrow" aria-hidden="true">→</span></a>
+                <h1 id="flow-title" data-i18n="done.request-complete">Request complete.</h1>
+                <p class="intro" data-i18n="done.in-a-live-clinic-reception-would">In a live clinic, reception would get in touch to confirm the time. This demonstration sends no patient details.</p>
+                <a class="button button-primary" href="../../index.html"><span data-i18n="done.return-to-form">Return to FORM</span> <span class="arrow" aria-hidden="true">→</span></a>
             </section>
         </main>
     </body>

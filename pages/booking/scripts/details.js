@@ -6,13 +6,13 @@ let appointment;
 try {
     const saved = sessionStorage.getItem(storageKey);
     appointment = saved ? JSON.parse(saved) : null;
-} catch (error) {
-    errorMessage.textContent = `Your appointment details could not be loaded: ${error.message}`;
+} catch {
+    i18n.bind(errorMessage, "error.load");
     form.hidden = true;
 }
 
 if (!appointment && !errorMessage.textContent) {
-    errorMessage.textContent = "Your appointment choices are missing. Return to step 1 to start again.";
+    i18n.bind(errorMessage, "error.missing");
     form.hidden = true;
 }
 
@@ -25,17 +25,17 @@ if (appointment) {
 form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!appointment) {
-        errorMessage.textContent = "Your appointment choices are missing. Return to step 1 to start again.";
+        i18n.bind(errorMessage, "error.missing");
         return;
     }
 
-    errorMessage.textContent = "";
+    i18n.clear(errorMessage);
     Object.assign(appointment, Object.fromEntries(new FormData(form).entries()));
 
     try {
         sessionStorage.setItem(storageKey, JSON.stringify(appointment));
-    } catch (error) {
-        errorMessage.textContent = `Your details could not be saved in this browser session: ${error.message}`;
+    } catch {
+        i18n.bind(errorMessage, "error.save");
         return;
     }
 

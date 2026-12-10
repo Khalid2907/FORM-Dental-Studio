@@ -8,103 +8,103 @@ const appointmentForm = document.querySelector("#appointment-form");
 
 const detailContent = {
     "treatment-general": {
-        eyebrow: "Treatments",
-        title: "General dentistry",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.general-dentistry",
         image: "assets/images/detail/consultation.jpg",
-        description: "We’ll review your dental history, examine your teeth and gums, and talk through any changes you’ve noticed."
+        description: "dialog.treatment-general.description"
     },
 
     "treatment-cosmetic": {
-        eyebrow: "Treatments",
-        title: "Cosmetic dentistry",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.cosmetic-dentistry",
         image: "assets/images/detail/shade-guide.jpg",
-        description: "Bring the questions you have about your smile. We’ll discuss possible approaches, their trade-offs, and the care they involve."
+        description: "dialog.treatment-cosmetic.description"
     },
 
     "treatment-whitening": {
-        eyebrow: "Treatments",
-        title: "Teeth whitening",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.teeth-whitening",
         image: "assets/images/detail/whitening-before.jpg",
-        description: "We’ll assess your starting shade and any sensitivity before discussing suitable options."
+        description: "dialog.treatment-whitening.description"
     },
 
     "treatment-orthodontics": {
-        eyebrow: "Treatments",
-        title: "Orthodontics",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.orthodontics",
         image: "assets/images/detail/aligner.jpg",
-        description: "An orthodontic consultation looks at your bite and alignment. You’ll have time to discuss treatment length and daily care."
+        description: "dialog.treatment-orthodontics.description"
     },
 
     "treatment-implants": {
-        eyebrow: "Treatments",
-        title: "Dental implants",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.dental-implants",
         image: "assets/images/detail/scanner.jpg",
-        description: "An assessment looks at the area around the missing tooth and helps you compare restorative options."
+        description: "dialog.treatment-implants.description"
     },
 
     "treatment-pediatric": {
-        eyebrow: "Treatments",
-        title: "Pediatric dentistry",
+        eyebrow: "nav.treatments",
+        title: "what-we-do.pediatric-dentistry",
         image: "assets/images/detail/lounge.jpg",
-        description: "We introduce the space at your child’s pace and discuss everyday habits with you."
+        description: "dialog.treatment-pediatric.description"
     },
 
     "doctor-omar": {
-        eyebrow: "General & cosmetic dentist",
-        title: "Dr. Omar Hassan",
+        eyebrow: "dialog.doctor-omar.eyebrow",
+        title: "the-people.dr-omar-hassan",
         image: "assets/images/detail/omar.jpg",
-        description: "Omar starts with what you want to change and what you want to keep. His consultations cover routine care and cosmetic options. Fictional clinician profile."
+        description: "dialog.doctor-omar.description"
     },
 
     "doctor-lina": {
-        eyebrow: "Orthodontist",
-        title: "Dr. Lina Adel",
+        eyebrow: "the-people.orthodontist",
+        title: "the-people.dr-lina-adel",
         image: "assets/images/detail/lina.jpg",
-        description: "Lina makes the choices around braces and aligners easier to understand. Her consultations focus on bite, alignment, and treatment choices. Fictional clinician profile."
+        description: "dialog.doctor-lina.description"
     },
 
     "doctor-youssef": {
-        eyebrow: "Restorative dentist",
-        title: "Dr. Youssef Nabil",
+        eyebrow: "dialog.doctor-youssef.eyebrow",
+        title: "the-people.dr-youssef-nabil",
         image: "assets/images/detail/youssef.jpg",
-        description: "Youssef helps patients weigh options for repairing or replacing teeth. His consultations cover restorative damage or missing teeth. Fictional clinician profile."
+        description: "dialog.doctor-youssef.description"
     },
     
     location: {
-        eyebrow: "Location",
-        title: "New Cairo, Egypt",
-        description: "FORM Dental Studio is a fictional studio. The map indicates the location experience; the address is a placeholder."
+        eyebrow: "dialog.location.eyebrow",
+        title: "dialog.location.title",
+        description: "dialog.location.description"
     },
     
     reception: {
-        eyebrow: "Contact",
-        title: "Message reception",
-        description: "The live clinic would open a WhatsApp conversation with reception. The number in this fictional studio concept is a placeholder."
+        eyebrow: "nav.contact",
+        title: "dialog.reception.title",
+        description: "dialog.reception.description"
     },
     
     social: {
-        eyebrow: "Social",
-        title: "FORM on social",
-        description: "Instagram and Facebook are demonstration links for this fictional studio."
+        eyebrow: "dialog.social.eyebrow",
+        title: "dialog.social.title",
+        description: "dialog.social.description"
     },
     
     privacy: {
-        eyebrow: "Privacy policy",
-        title: "Your privacy",
-        description: "This design prototype uses sample information. Appointment interactions simulate the reception experience and do not send or store patient details."
+        eyebrow: "footer.privacy-policy",
+        title: "dialog.privacy.title",
+        description: "dialog.privacy.description"
     },
     
     terms: {
-        eyebrow: "Terms & conditions",
-        title: "Portfolio concept",
-        description: "FORM Dental Studio, its team, reviews, and illustrated outcomes were created for this design project."
+        eyebrow: "footer.terms-conditions",
+        title: "dialog.terms.title",
+        description: "dialog.terms.description"
     },
     
     "request-help": {
-        eyebrow: "Appointment request",
-        title: "Check your details",
-        description: "Please include your name, phone number, email, preferred treatment, and date. Your message is optional. Preview a completed example below.",
-        action: "PREVIEW SAMPLE REQUEST",
+        eyebrow: "dialog.request-help.eyebrow",
+        title: "appointments.check-your-details",
+        description: "dialog.request-help.description",
+        action: "dialog.request-help.action",
         actionType: "sample-request"
     }
 };
@@ -116,8 +116,8 @@ function openDialog() {
 }
 
 function setDialogContent({ eyebrow, title, description, image, action, actionType }) {
-    detailEyebrow.textContent = eyebrow;
-    detailTitle.textContent = title;
+    i18n.bind(detailEyebrow, eyebrow);
+    i18n.bind(detailTitle, title);
     detailBody.replaceChildren();
 
     if (image) {
@@ -129,7 +129,7 @@ function setDialogContent({ eyebrow, title, description, image, action, actionTy
 
     if (description) {
         const paragraph = document.createElement("p");
-        paragraph.textContent = description;
+        i18n.bind(paragraph, description);
         detailBody.append(paragraph);
     }
 
@@ -141,7 +141,7 @@ function setDialogContent({ eyebrow, title, description, image, action, actionTy
         actionButton.className = "dialog-action";
         actionButton.type = "button";
         actionButton.dataset.dialogAction = actionType;
-        actionButton.textContent = action;
+        i18n.bind(actionButton, action);
         actions.append(actionButton);
         detailBody.append(actions);
     }
@@ -149,42 +149,21 @@ function setDialogContent({ eyebrow, title, description, image, action, actionTy
     openDialog();
 }
 
-function appendReviewRows(data) {
-    const labels = {
-        fullName: "Name",
-        phone: "Phone",
-        email: "Email",
-        preferredTreatment: "Treatment",
-        preferredDate: "Date",
-        message: "Message"
-    };
+function appendReviewRows(data, sample) {
     const summary = document.createElement("dl");
 
-    Object.entries(labels).forEach(([key, label]) => {
-        if (!data[key]) {
-            return;
-        }
-
-        const row = document.createElement("div");
-        const term = document.createElement("dt");
-        const value = document.createElement("dd");
-        term.textContent = label;
-        value.textContent = data[key];
-        row.append(term, value);
-        summary.append(row);
-    });
-
+    appointmentSummary.append(summary, data, sample);
     detailBody.append(summary);
 }
 
-function showReview(data) {
-    detailEyebrow.textContent = "Sample request";
-    detailTitle.textContent = "Review your visit";
+function showReview(data, sample = false) {
+    i18n.bind(detailEyebrow, "review.sample");
+    i18n.bind(detailTitle, "review.review-your-visit");
     detailBody.replaceChildren();
-    appendReviewRows(data);
+    appendReviewRows(data, sample);
 
     const description = document.createElement("p");
-    description.textContent = "Submitting this sample does not send your information.";
+    i18n.bind(description, "review.notice");
     detailBody.append(description);
 
     const actions = document.createElement("div");
@@ -193,7 +172,7 @@ function showReview(data) {
     submitButton.className = "dialog-action";
     submitButton.type = "button";
     submitButton.dataset.dialogAction = "submit-request";
-    submitButton.textContent = "SUBMIT SAMPLE REQUEST";
+    i18n.bind(submitButton, "review.submit");
     actions.append(submitButton);
     detailBody.append(actions);
     openDialog();
@@ -201,9 +180,9 @@ function showReview(data) {
 
 function showCompletion() {
     setDialogContent({
-        eyebrow: "Portfolio demo",
-        title: "Request complete.",
-        description: "In a live clinic, reception would get in touch to confirm the time. This demonstration sends no patient details."
+        eyebrow: "done.portfolio-demo",
+        title: "done.request-complete",
+        description: "done.in-a-live-clinic-reception-would"
     });
 }
 
@@ -276,13 +255,13 @@ detailBody.addEventListener("click", (event) => {
 
     if (action.dataset.dialogAction === "sample-request") {
         showReview({
-            fullName: "Nour Adel",
+            fullName: "sample.name",
             phone: "+20 10 XXXX XXXX",
             email: "nour@example.com",
             preferredTreatment: "General dentistry",
-            preferredDate: "8 December 2026",
-            message: "First visit to the studio."
-        });
+            preferredDate: "2026-12-08",
+            message: "sample.message"
+        }, true);
         return;
     }
 

@@ -161,7 +161,7 @@ textarea:focus-visible {
     font-weight: 600;
 }
 
-.field label span {
+.field label span:last-child {
     color: var(--muted);
     font-weight: 400;
 }
@@ -264,7 +264,7 @@ textarea:focus-visible {
 
     .return-link {
         max-width: 8rem;
-        text-align: right;
+        text-align: end;
     }
 
     .flow-shell {

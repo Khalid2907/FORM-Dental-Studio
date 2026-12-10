@@ -6,12 +6,12 @@ try {
     if (sessionStorage.getItem(completionKey) !== "true") {
         confirmation.hidden = true;
         errorMessage.hidden = false;
-        errorMessage.textContent = "There is no completed sample request in this browser session.";
+        i18n.bind(errorMessage, "error.noConfirmation");
     } else {
         sessionStorage.removeItem("form-dental-appointment");
     }
-} catch (error) {
+} catch {
     confirmation.hidden = true;
     errorMessage.hidden = false;
-    errorMessage.textContent = `The demo confirmation could not be loaded: ${error.message}`;
+    i18n.bind(errorMessage, "error.confirmation");
 }

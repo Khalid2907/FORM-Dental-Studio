@@ -1,0 +1,71 @@
+@font-face {
+    font-family: Cairo;
+    src: url("assets/fonts/cairo/cairo-arabic.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 200 1000;
+    font-display: swap;
+}
+
+.language-switch {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    padding: 3px;
+    gap: 2px;
+    border: 1px solid #cbc8c1;
+    border-radius: 2rem;
+    color: #202124;
+}
+
+.language-switch[hidden], .flow-form[hidden] { display: none; }
+
+.language-switch button {
+    border: 0;
+    border-radius: inherit;
+    min-inline-size: 2rem;
+    min-block-size: 2rem;
+    padding-inline: 0.4rem;
+    color: inherit;
+    background: transparent;
+    font: 700 0.7rem/1 Inter, Arial, sans-serif;
+    cursor: pointer;
+    transition: color 160ms ease, background-color 160ms ease;
+}
+
+.language-switch button[aria-pressed="true"] {
+    color: white;
+    background: #2446e8;
+}
+
+.language-switch button:focus-visible {
+    outline: 2px solid #202124;
+    outline-offset: 2px;
+}
+
+html:lang(ar) {
+    --Font-sans: Cairo, Tahoma, Arial, sans-serif;
+    --Font-heading: var(--Font-sans);
+    --body: var(--Font-sans);
+    --heading: var(--Font-sans);
+}
+
+html:lang(ar) body :is(p, h1, h2, h3, h4, a, label, button, figcaption, strong) {
+    letter-spacing: normal;
+}
+
+html:lang(ar) body :is(h1, h2, h3, h4) { line-height: 1.35; }
+html:lang(ar) body p { line-height: 1.75; }
+html:lang(ar) .arrow { scale: -1 1; }
+html:lang(ar) [dir="ltr"]:is(p, dd, address a, address span) { text-align: right; }
+
+@media (max-width: 640px) {
+    header > nav { column-gap: 0.5rem; }
+    header > nav .logo { width: clamp(5.75rem, 23vw, 8.75rem); }
+    .nav-links { flex-wrap: wrap; }
+    .flow-header { align-items: center; flex-wrap: wrap; }
+    .flow-header .return-link { margin-inline-start: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .language-switch button { transition: none; }
+}

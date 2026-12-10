@@ -18,13 +18,13 @@ try {
         form.elements.preferredDate.value = appointment.preferredDate || "";
         form.elements.message.value = appointment.message || "";
     }
-} catch (error) {
-    errorMessage.textContent = `This browser could not restore your previous step: ${error.message}`;
+} catch {
+    i18n.bind(errorMessage, "error.restore");
 }
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
-    errorMessage.textContent = "";
+    i18n.clear(errorMessage);
 
     let appointment = {};
     try {
@@ -32,8 +32,8 @@ form.addEventListener("submit", (event) => {
         appointment = saved ? JSON.parse(saved) : {};
         Object.assign(appointment, Object.fromEntries(new FormData(form).entries()));
         sessionStorage.setItem(storageKey, JSON.stringify(appointment));
-    } catch (error) {
-        errorMessage.textContent = `Your details could not be saved in this browser session: ${error.message}`;
+    } catch {
+        i18n.bind(errorMessage, "error.save");
         return;
     }
 

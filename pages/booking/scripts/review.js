@@ -8,48 +8,31 @@ let appointment;
 try {
     const saved = sessionStorage.getItem(storageKey);
     appointment = saved ? JSON.parse(saved) : null;
-} catch (error) {
-    errorMessage.textContent = `Your appointment details could not be loaded: ${error.message}`;
+} catch {
+    i18n.bind(errorMessage, "error.load");
     form.hidden = true;
 }
 
 if (!appointment && !errorMessage.textContent) {
-    errorMessage.textContent = "Your appointment details are missing. Return to step 1 to start again.";
+    i18n.bind(errorMessage, "error.missing");
     form.hidden = true;
 }
 
 if (appointment) {
-    const rows = [
-        ["Name", appointment.fullName],
-        ["Phone", appointment.phone],
-        ["Email", appointment.email],
-        ["Treatment", appointment.preferredTreatment],
-        ["Preferred date", appointment.preferredDate],
-        ["Message", appointment.message || "None"]
-    ];
-
-    rows.forEach(([label, value]) => {
-        const row = document.createElement("div");
-        const term = document.createElement("dt");
-        const description = document.createElement("dd");
-        term.textContent = label;
-        description.textContent = value;
-        row.append(term, description);
-        summary.append(row);
-    });
+    appointmentSummary.append(summary, appointment);
 }
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!appointment) {
-        errorMessage.textContent = "Your appointment details are missing. Return to step 1 to start again.";
+        i18n.bind(errorMessage, "error.missing");
         return;
     }
 
     try {
         sessionStorage.setItem(completionKey, "true");
-    } catch (error) {
-        errorMessage.textContent = `The demo could not complete in this browser session: ${error.message}`;
+    } catch {
+        i18n.bind(errorMessage, "error.complete");
         return;
     }
 
