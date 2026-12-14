@@ -1445,7 +1445,7 @@ header > nav {
     color: var(--Dark-ink);
     padding: 5.75rem max(clamp(1.25rem, 5.83vw, 5.25rem), calc((100% - 79.5rem) / 2));
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 46.4375rem);
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(58%, 46.4375rem));
     grid-template-rows: auto 1fr;
     align-items: start;
     column-gap: clamp(2.5rem, 5vw, 4.5rem);
@@ -2472,7 +2472,7 @@ header > nav {
     *::before,
     *::after {
 
-        transition-duration: 0.01ms !important;
+        transition-duration: 0s !important;
 
     }
 

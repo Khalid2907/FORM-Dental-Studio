@@ -23,6 +23,7 @@ const i18n = (() => {
 
     restore();
     setDirection();
+    if (language !== "en") root.dataset.translating = "";
 
     function t(key) {
         return catalogs.get(language)?.[key] ?? catalogs.get("en")?.[key];
@@ -84,6 +85,7 @@ const i18n = (() => {
     document.addEventListener("DOMContentLoaded", () => {
         if (!catalogs.has(language)) language = "en";
         render();
+        delete root.dataset.translating;
         document.querySelectorAll(".language-switch").forEach(group => {
             group.hidden = false;
             group.addEventListener("click", event => {

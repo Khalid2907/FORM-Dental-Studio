@@ -6,6 +6,8 @@
     font-display: swap;
 }
 
+html[data-translating] body { visibility: hidden; }
+
 .language-switch {
     display: inline-flex;
     flex: none;
@@ -42,21 +44,32 @@
     outline-offset: 2px;
 }
 
-html:lang(ar) {
+html[lang="ar"] {
     --Font-sans: Cairo, Tahoma, Arial, sans-serif;
     --Font-heading: var(--Font-sans);
     --body: var(--Font-sans);
     --heading: var(--Font-sans);
 }
 
-html:lang(ar) body :is(p, h1, h2, h3, h4, a, label, button, figcaption, strong) {
+html[lang="ar"] body :is(p, h1, h2, h3, h4, a, label, button, figcaption, strong) {
     letter-spacing: normal;
 }
 
-html:lang(ar) body :is(h1, h2, h3, h4) { line-height: 1.35; }
-html:lang(ar) body p { line-height: 1.75; }
-html:lang(ar) .arrow { scale: -1 1; }
-html:lang(ar) [dir="ltr"]:is(p, dd, address a, address span) { text-align: right; }
+html[lang="ar"] body :is(h1, h2, h3, h4) { line-height: 1.35; }
+html[lang="ar"] body p { line-height: 1.75; }
+html[lang="ar"] .arrow { scale: -1 1; }
+html[lang="ar"] [dir="ltr"]:is(p, dd, address a, address span) { text-align: right; }
+
+html[lang="ar"] .hero-text-wrapper { container-type: inline-size; }
+html[lang="ar"] .hero-title {
+    font-size: min(17cqi, 5.75rem);
+    line-height: 1.24;
+}
+
+@media (max-width: 360px) {
+    header > nav > .cta-button { padding-inline: 0.45rem; }
+    header > nav .language-switch button { min-inline-size: 1.75rem; }
+}
 
 @media (max-width: 640px) {
     header > nav { column-gap: 0.5rem; }
